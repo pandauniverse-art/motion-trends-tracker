@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T18:08:39.076637",
+  "lastUpdated": "2026-12-16T10:56:06.698526",
   "totalVideos": 50,
   "keywordTrends": [
     {
@@ -16,11 +16,11 @@
     },
     {
       "keyword": "cinema 4d motion",
-      "count": 8
+      "count": 9
     },
     {
       "keyword": "motion design trends",
-      "count": 7
+      "count": 6
     },
     {
       "keyword": "motion graphics 2024",
@@ -30,7 +30,7 @@
   "platformStats": {
     "youtube": {
       "count": 50,
-      "totalViews": 50223863
+      "totalViews": 51162441
     },
     "vimeo": {
       "count": 0,
@@ -47,12 +47,12 @@
       "channel": "SIRMADII AEP",
       "publishedAt": "2026-11-20T11:51:08Z",
       "url": "https://www.youtube.com/watch?v=LZGtUOEeL0w",
-      "viewCount": 8911179,
+      "viewCount": 8921646,
       "likeCount": 0,
-      "commentCount": 287,
+      "commentCount": 289,
       "duration": "PT51S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-15T18:07:57.651237",
+      "collectedAt": "2026-12-16T10:55:25.480864",
       "engagementScore": 0.06
     },
     {
@@ -64,13 +64,13 @@
       "channel": "SimRush3D",
       "publishedAt": "2026-11-16T12:00:16Z",
       "url": "https://www.youtube.com/watch?v=JLXcNua8drw",
-      "viewCount": 4421512,
-      "likeCount": 12860,
+      "viewCount": 4487411,
+      "likeCount": 13066,
       "commentCount": 13,
       "duration": "PT7S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-15T18:07:58.431369",
-      "engagementScore": 2.91
+      "collectedAt": "2026-12-16T10:55:26.432069",
+      "engagementScore": 2.92
     },
     {
       "platform": "youtube",
@@ -81,13 +81,13 @@
       "channel": "SimRush3D",
       "publishedAt": "2026-11-16T12:00:16Z",
       "url": "https://www.youtube.com/watch?v=JLXcNua8drw",
-      "viewCount": 4421512,
-      "likeCount": 12860,
+      "viewCount": 4487411,
+      "likeCount": 13066,
       "commentCount": 13,
       "duration": "PT7S",
       "keyword": "3d motion design",
-      "collectedAt": "2026-12-15T18:07:58.814250",
-      "engagementScore": 2.91
+      "collectedAt": "2026-12-16T10:55:26.858453",
+      "engagementScore": 2.92
     },
     {
       "platform": "youtube",
@@ -98,13 +98,13 @@
       "channel": "XUCHIHA",
       "publishedAt": "2026-11-26T13:57:04Z",
       "url": "https://www.youtube.com/watch?v=-fWfbeWkYgE",
-      "viewCount": 4076383,
-      "likeCount": 114603,
-      "commentCount": 2238,
+      "viewCount": 4157633,
+      "likeCount": 116511,
+      "commentCount": 2262,
       "duration": "PT26S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-15T18:07:57.651250",
-      "engagementScore": 29.21
+      "collectedAt": "2026-12-16T10:55:25.480878",
+      "engagementScore": 29.11
     },
     {
       "platform": "youtube",
@@ -115,12 +115,12 @@
       "channel": "Abdulaziz-Edits",
       "publishedAt": "2026-11-24T15:30:08Z",
       "url": "https://www.youtube.com/watch?v=-HyD6mt3Q64",
-      "viewCount": 2945384,
-      "likeCount": 94415,
+      "viewCount": 2946203,
+      "likeCount": 94434,
       "commentCount": 440,
       "duration": "PT57S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-15T18:07:57.651253",
+      "collectedAt": "2026-12-16T10:55:25.480881",
       "engagementScore": 32.35
     },
     {
@@ -132,12 +132,12 @@
       "channel": "Meta Tamim",
       "publishedAt": "2026-11-19T16:08:48Z",
       "url": "https://www.youtube.com/watch?v=4XI03wB-q5s",
-      "viewCount": 2306944,
+      "viewCount": 2307101,
       "likeCount": 0,
       "commentCount": 189,
       "duration": "PT37S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-15T18:07:57.651256",
+      "collectedAt": "2026-12-16T10:55:25.480884",
       "engagementScore": 0.16
     },
     {
@@ -149,12 +149,12 @@
       "channel": "Elwafi Life",
       "publishedAt": "2026-11-16T17:00:38Z",
       "url": "https://www.youtube.com/watch?v=8XaXlQTXHkM",
-      "viewCount": 2175189,
-      "likeCount": 21472,
+      "viewCount": 2175540,
+      "likeCount": 21475,
       "commentCount": 24,
       "duration": "PT19S",
       "keyword": "cinema 4d motion",
-      "collectedAt": "2026-12-15T18:07:58.026100",
+      "collectedAt": "2026-12-16T10:55:25.899562",
       "engagementScore": 9.89
     },
     {
@@ -166,13 +166,13 @@
       "channel": "BC-Studio",
       "publishedAt": "2026-11-20T09:58:11Z",
       "url": "https://www.youtube.com/watch?v=ypJlTXgkGek",
-      "viewCount": 2104418,
-      "likeCount": 36685,
-      "commentCount": 1412,
+      "viewCount": 2124827,
+      "likeCount": 36999,
+      "commentCount": 1433,
       "duration": "PT1M27S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-15T18:07:57.651259",
-      "engagementScore": 18.77
+      "collectedAt": "2026-12-16T10:55:25.480887",
+      "engagementScore": 18.76
     },
     {
       "platform": "youtube",
@@ -183,13 +183,13 @@
       "channel": "FicTic_Editz",
       "publishedAt": "2026-11-25T06:01:48Z",
       "url": "https://www.youtube.com/watch?v=7IWpQw7cOj8",
-      "viewCount": 1513594,
-      "likeCount": 79080,
-      "commentCount": 2935,
+      "viewCount": 1535470,
+      "likeCount": 79741,
+      "commentCount": 2944,
       "duration": "PT26S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-15T18:07:57.651265",
-      "engagementScore": 56.12
+      "collectedAt": "2026-12-16T10:55:25.480893",
+      "engagementScore": 55.77
     },
     {
       "platform": "youtube",
@@ -200,13 +200,13 @@
       "channel": "Abdulaziz-Edits",
       "publishedAt": "2026-11-26T16:04:52Z",
       "url": "https://www.youtube.com/watch?v=Y2gTALrWrVs",
-      "viewCount": 1300327,
-      "likeCount": 32782,
-      "commentCount": 415,
+      "viewCount": 1302549,
+      "likeCount": 32815,
+      "commentCount": 416,
       "duration": "PT58S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-15T18:07:57.651262",
-      "engagementScore": 25.85
+      "collectedAt": "2026-12-16T10:55:25.480890",
+      "engagementScore": 25.83
     },
     {
       "platform": "youtube",
@@ -217,13 +217,13 @@
       "channel": "Goretska AI",
       "publishedAt": "2026-11-30T23:58:15Z",
       "url": "https://www.youtube.com/watch?v=JmR5zS42Bt8",
-      "viewCount": 1097138,
-      "likeCount": 29996,
-      "commentCount": 10410,
+      "viewCount": 1116097,
+      "likeCount": 30454,
+      "commentCount": 10577,
       "duration": "PT22M25S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-15T18:07:58.431380",
-      "engagementScore": 46.32
+      "collectedAt": "2026-12-16T10:55:26.432083",
+      "engagementScore": 46.24
     },
     {
       "platform": "youtube",
@@ -234,30 +234,13 @@
       "channel": "Goretska AI",
       "publishedAt": "2026-11-30T23:58:15Z",
       "url": "https://www.youtube.com/watch?v=JmR5zS42Bt8",
-      "viewCount": 1097138,
-      "likeCount": 29996,
-      "commentCount": 10410,
+      "viewCount": 1116097,
+      "likeCount": 30454,
+      "commentCount": 10577,
       "duration": "PT22M25S",
       "keyword": "3d motion design",
-      "collectedAt": "2026-12-15T18:07:58.814261",
-      "engagementScore": 46.32
-    },
-    {
-      "platform": "youtube",
-      "id": "9JGnzzoYEac",
-      "title": "Procedural 3D Character Physics &amp; Motion Experiments | Live Cinema 4D Animation Stream",
-      "description": "Explore the world of satisfying procedural 3D character motion and dynamic simulations, live! Watch as Pacman-inspired ...",
-      "thumbnail": "https://i.ytimg.com/vi/9JGnzzoYEac/hqdefault.jpg",
-      "channel": "Fireknight99",
-      "publishedAt": "2026-11-19T14:49:58Z",
-      "url": "https://www.youtube.com/watch?v=9JGnzzoYEac",
-      "viewCount": 1048847,
-      "likeCount": 604,
-      "commentCount": 0,
-      "duration": "P0D",
-      "keyword": "cinema 4d motion",
-      "collectedAt": "2026-12-15T18:07:58.026111",
-      "engagementScore": 0.58
+      "collectedAt": "2026-12-16T10:55:26.858467",
+      "engagementScore": 46.24
     },
     {
       "platform": "youtube",
@@ -268,13 +251,30 @@
       "channel": "Daksh Craft yt ",
       "publishedAt": "2026-12-09T14:37:43Z",
       "url": "https://www.youtube.com/watch?v=n83nYrJR8Kc",
-      "viewCount": 1045881,
-      "likeCount": 4292,
+      "viewCount": 1102262,
+      "likeCount": 4524,
       "commentCount": 2,
       "duration": "PT22S",
       "keyword": "3d motion design",
-      "collectedAt": "2026-12-15T18:07:58.814264",
+      "collectedAt": "2026-12-16T10:55:26.858470",
       "engagementScore": 4.11
+    },
+    {
+      "platform": "youtube",
+      "id": "9JGnzzoYEac",
+      "title": "Procedural 3D Character Physics &amp; Motion Experiments | Live Cinema 4D Animation Stream",
+      "description": "Explore the world of satisfying procedural 3D character motion and dynamic simulations, live! Watch as Pacman-inspired ...",
+      "thumbnail": "https://i.ytimg.com/vi/9JGnzzoYEac/hqdefault.jpg",
+      "channel": "Fireknight99",
+      "publishedAt": "2026-11-19T14:49:58Z",
+      "url": "https://www.youtube.com/watch?v=9JGnzzoYEac",
+      "viewCount": 1068250,
+      "likeCount": 617,
+      "commentCount": 0,
+      "duration": "P0D",
+      "keyword": "cinema 4d motion",
+      "collectedAt": "2026-12-16T10:55:25.899576",
+      "engagementScore": 0.58
     },
     {
       "platform": "youtube",
@@ -285,13 +285,13 @@
       "channel": "Eagle Stan",
       "publishedAt": "2026-12-03T12:00:25Z",
       "url": "https://www.youtube.com/watch?v=0etaXpMtbs0",
-      "viewCount": 1030747,
-      "likeCount": 55183,
-      "commentCount": 1183,
+      "viewCount": 1054358,
+      "likeCount": 55766,
+      "commentCount": 1191,
       "duration": "PT35S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-15T18:07:57.651275",
-      "engagementScore": 55.83
+      "collectedAt": "2026-12-16T10:55:25.480902",
+      "engagementScore": 55.15
     },
     {
       "platform": "youtube",
@@ -302,13 +302,13 @@
       "channel": "Space Cinema",
       "publishedAt": "2026-11-22T12:54:00Z",
       "url": "https://www.youtube.com/watch?v=NsDKcOtWIlw",
-      "viewCount": 1027470,
-      "likeCount": 21405,
+      "viewCount": 1039243,
+      "likeCount": 21576,
       "commentCount": 71,
       "duration": "PT2M35S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-15T18:07:57.651272",
-      "engagementScore": 20.97
+      "collectedAt": "2026-12-16T10:55:25.480899",
+      "engagementScore": 20.9
     },
     {
       "platform": "youtube",
@@ -319,12 +319,12 @@
       "channel": "miles.film75",
       "publishedAt": "2026-11-21T07:37:04Z",
       "url": "https://www.youtube.com/watch?v=exz7jt4qfmQ",
-      "viewCount": 931232,
-      "likeCount": 10529,
+      "viewCount": 931293,
+      "likeCount": 10530,
       "commentCount": 26,
       "duration": "PT2M49S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-15T18:07:57.651269",
+      "collectedAt": "2026-12-16T10:55:25.480896",
       "engagementScore": 11.36
     },
     {
@@ -336,13 +336,13 @@
       "channel": "Davinci",
       "publishedAt": "2026-12-01T12:33:28Z",
       "url": "https://www.youtube.com/watch?v=RUvBl4vH3OQ",
-      "viewCount": 781367,
-      "likeCount": 19509,
-      "commentCount": 4969,
+      "viewCount": 790085,
+      "likeCount": 19723,
+      "commentCount": 4978,
       "duration": "PT10M59S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-15T18:07:58.431389",
-      "engagementScore": 37.69
+      "collectedAt": "2026-12-16T10:55:26.432092",
+      "engagementScore": 37.56
     },
     {
       "platform": "youtube",
@@ -353,13 +353,13 @@
       "channel": "Davinci",
       "publishedAt": "2026-12-01T12:33:28Z",
       "url": "https://www.youtube.com/watch?v=RUvBl4vH3OQ",
-      "viewCount": 781367,
-      "likeCount": 19509,
-      "commentCount": 4969,
+      "viewCount": 790085,
+      "likeCount": 19723,
+      "commentCount": 4978,
       "duration": "PT10M59S",
       "keyword": "3d motion design",
-      "collectedAt": "2026-12-15T18:07:58.814267",
-      "engagementScore": 37.69
+      "collectedAt": "2026-12-16T10:55:26.858476",
+      "engagementScore": 37.56
     },
     {
       "platform": "youtube",
@@ -370,13 +370,13 @@
       "channel": "Dan Kieft",
       "publishedAt": "2026-11-16T16:33:20Z",
       "url": "https://www.youtube.com/watch?v=OO6J2w_FBnE",
-      "viewCount": 775997,
+      "viewCount": 783606,
       "likeCount": 0,
       "commentCount": 216,
       "duration": "PT22M30S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-15T18:07:58.431384",
-      "engagementScore": 0.56
+      "collectedAt": "2026-12-16T10:55:26.432086",
+      "engagementScore": 0.55
     }
   ],
   "topEngagement": [
@@ -389,13 +389,13 @@
       "channel": "FicTic_Editz",
       "publishedAt": "2026-11-25T06:01:48Z",
       "url": "https://www.youtube.com/watch?v=7IWpQw7cOj8",
-      "viewCount": 1513594,
-      "likeCount": 79080,
-      "commentCount": 2935,
+      "viewCount": 1535470,
+      "likeCount": 79741,
+      "commentCount": 2944,
       "duration": "PT26S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-15T18:07:57.651265",
-      "engagementScore": 56.12
+      "collectedAt": "2026-12-16T10:55:25.480893",
+      "engagementScore": 55.77
     },
     {
       "platform": "youtube",
@@ -406,13 +406,13 @@
       "channel": "Eagle Stan",
       "publishedAt": "2026-12-03T12:00:25Z",
       "url": "https://www.youtube.com/watch?v=0etaXpMtbs0",
-      "viewCount": 1030747,
-      "likeCount": 55183,
-      "commentCount": 1183,
+      "viewCount": 1054358,
+      "likeCount": 55766,
+      "commentCount": 1191,
       "duration": "PT35S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-15T18:07:57.651275",
-      "engagementScore": 55.83
+      "collectedAt": "2026-12-16T10:55:25.480902",
+      "engagementScore": 55.15
     },
     {
       "platform": "youtube",
@@ -423,13 +423,13 @@
       "channel": "Alinwan Studios",
       "publishedAt": "2026-11-17T20:30:19Z",
       "url": "https://www.youtube.com/watch?v=uRcArQJO9yI",
-      "viewCount": 560016,
-      "likeCount": 29746,
-      "commentCount": 230,
+      "viewCount": 563758,
+      "likeCount": 29891,
+      "commentCount": 231,
       "duration": "PT1M11S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-15T18:07:58.431387",
-      "engagementScore": 53.94
+      "collectedAt": "2026-12-16T10:55:26.432089",
+      "engagementScore": 53.84
     },
     {
       "platform": "youtube",
@@ -440,13 +440,13 @@
       "channel": "Goretska AI",
       "publishedAt": "2026-11-30T23:58:15Z",
       "url": "https://www.youtube.com/watch?v=JmR5zS42Bt8",
-      "viewCount": 1097138,
-      "likeCount": 29996,
-      "commentCount": 10410,
+      "viewCount": 1116097,
+      "likeCount": 30454,
+      "commentCount": 10577,
       "duration": "PT22M25S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-15T18:07:58.431380",
-      "engagementScore": 46.32
+      "collectedAt": "2026-12-16T10:55:26.432083",
+      "engagementScore": 46.24
     },
     {
       "platform": "youtube",
@@ -457,13 +457,13 @@
       "channel": "Goretska AI",
       "publishedAt": "2026-11-30T23:58:15Z",
       "url": "https://www.youtube.com/watch?v=JmR5zS42Bt8",
-      "viewCount": 1097138,
-      "likeCount": 29996,
-      "commentCount": 10410,
+      "viewCount": 1116097,
+      "likeCount": 30454,
+      "commentCount": 10577,
       "duration": "PT22M25S",
       "keyword": "3d motion design",
-      "collectedAt": "2026-12-15T18:07:58.814261",
-      "engagementScore": 46.32
+      "collectedAt": "2026-12-16T10:55:26.858467",
+      "engagementScore": 46.24
     },
     {
       "platform": "youtube",
@@ -474,13 +474,13 @@
       "channel": "Davinci",
       "publishedAt": "2026-12-01T12:33:28Z",
       "url": "https://www.youtube.com/watch?v=RUvBl4vH3OQ",
-      "viewCount": 781367,
-      "likeCount": 19509,
-      "commentCount": 4969,
+      "viewCount": 790085,
+      "likeCount": 19723,
+      "commentCount": 4978,
       "duration": "PT10M59S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-15T18:07:58.431389",
-      "engagementScore": 37.69
+      "collectedAt": "2026-12-16T10:55:26.432092",
+      "engagementScore": 37.56
     },
     {
       "platform": "youtube",
@@ -491,13 +491,13 @@
       "channel": "Davinci",
       "publishedAt": "2026-12-01T12:33:28Z",
       "url": "https://www.youtube.com/watch?v=RUvBl4vH3OQ",
-      "viewCount": 781367,
-      "likeCount": 19509,
-      "commentCount": 4969,
+      "viewCount": 790085,
+      "likeCount": 19723,
+      "commentCount": 4978,
       "duration": "PT10M59S",
       "keyword": "3d motion design",
-      "collectedAt": "2026-12-15T18:07:58.814267",
-      "engagementScore": 37.69
+      "collectedAt": "2026-12-16T10:55:26.858476",
+      "engagementScore": 37.56
     },
     {
       "platform": "youtube",
@@ -508,30 +508,13 @@
       "channel": "Abdulaziz-Edits",
       "publishedAt": "2026-11-24T15:30:08Z",
       "url": "https://www.youtube.com/watch?v=-HyD6mt3Q64",
-      "viewCount": 2945384,
-      "likeCount": 94415,
+      "viewCount": 2946203,
+      "likeCount": 94434,
       "commentCount": 440,
       "duration": "PT57S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-15T18:07:57.651253",
+      "collectedAt": "2026-12-16T10:55:25.480881",
       "engagementScore": 32.35
-    },
-    {
-      "platform": "youtube",
-      "id": "Sw9Mm78dKlo",
-      "title": "5 Design Ideas You Should Try | After Effects",
-      "description": "[Autopromotion] Motion Essence: https://editingshift.com/products/motion-essence-pack Grid (working on AE 24, 25, 26): ...",
-      "thumbnail": "https://i.ytimg.com/vi/Sw9Mm78dKlo/hqdefault.jpg",
-      "channel": "Bart_VFX",
-      "publishedAt": "2026-11-15T18:09:57Z",
-      "url": "https://www.youtube.com/watch?v=Sw9Mm78dKlo",
-      "viewCount": 24811,
-      "likeCount": 725,
-      "commentCount": 18,
-      "duration": "PT4M2S",
-      "keyword": "motion design trends",
-      "collectedAt": "2026-12-15T18:07:57.231556",
-      "engagementScore": 30.67
     },
     {
       "platform": "youtube",
@@ -542,19 +525,36 @@
       "channel": "XUCHIHA",
       "publishedAt": "2026-11-26T13:57:04Z",
       "url": "https://www.youtube.com/watch?v=-fWfbeWkYgE",
-      "viewCount": 4076383,
-      "likeCount": 114603,
-      "commentCount": 2238,
+      "viewCount": 4157633,
+      "likeCount": 116511,
+      "commentCount": 2262,
       "duration": "PT26S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-15T18:07:57.651250",
-      "engagementScore": 29.21
+      "collectedAt": "2026-12-16T10:55:25.480878",
+      "engagementScore": 29.11
+    },
+    {
+      "platform": "youtube",
+      "id": "Y2gTALrWrVs",
+      "title": "&quot;Priscilla Did Nothing Wrong&quot; 💀 | Steps",
+      "description": "\"Show us your feet.\" Priscilla is the villain everyone loves from Netflix's Steps (2026). Film: Steps (2026) — Netflix Animation ...",
+      "thumbnail": "https://i.ytimg.com/vi/Y2gTALrWrVs/hqdefault.jpg",
+      "channel": "Abdulaziz-Edits",
+      "publishedAt": "2026-11-26T16:04:52Z",
+      "url": "https://www.youtube.com/watch?v=Y2gTALrWrVs",
+      "viewCount": 1302549,
+      "likeCount": 32815,
+      "commentCount": 416,
+      "duration": "PT58S",
+      "keyword": "after effects animation",
+      "collectedAt": "2026-12-16T10:55:25.480890",
+      "engagementScore": 25.83
     }
   ],
   "summary": {
     "youtubeVideos": 50,
     "vimeoVideos": 0,
-    "totalViews": 50223863,
-    "avgEngagement": 17.31
+    "totalViews": 51162441,
+    "avgEngagement": 16.2
   }
 }
