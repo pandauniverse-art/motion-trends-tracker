@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T04:32:43.413073",
+  "lastUpdated": "2026-12-18T03:50:15.867963",
   "totalVideos": 50,
   "keywordTrends": [
     {
@@ -7,20 +7,20 @@
       "count": 10
     },
     {
-      "keyword": "3d motion design",
-      "count": 10
-    },
-    {
       "keyword": "blender motion graphics",
       "count": 10
     },
     {
-      "keyword": "cinema 4d motion",
+      "keyword": "3d motion design",
       "count": 10
     },
     {
+      "keyword": "cinema 4d motion",
+      "count": 9
+    },
+    {
       "keyword": "motion graphics 2024",
-      "count": 5
+      "count": 6
     },
     {
       "keyword": "motion design trends",
@@ -30,7 +30,7 @@
   "platformStats": {
     "youtube": {
       "count": 50,
-      "totalViews": 40166987
+      "totalViews": 46443594
     },
     "vimeo": {
       "count": 0,
@@ -47,12 +47,12 @@
       "channel": "SIRMADII AEP",
       "publishedAt": "2026-11-20T11:51:08Z",
       "url": "https://www.youtube.com/watch?v=LZGtUOEeL0w",
-      "viewCount": 8927504,
+      "viewCount": 8933169,
       "likeCount": 0,
       "commentCount": 289,
       "duration": "PT51S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-17T04:32:08.704603",
+      "collectedAt": "2026-12-18T03:49:35.961429",
       "engagementScore": 0.06
     },
     {
@@ -64,13 +64,30 @@
       "channel": "XUCHIHA",
       "publishedAt": "2026-11-26T13:57:04Z",
       "url": "https://www.youtube.com/watch?v=-fWfbeWkYgE",
-      "viewCount": 4254229,
-      "likeCount": 118843,
-      "commentCount": 2311,
+      "viewCount": 4359542,
+      "likeCount": 121244,
+      "commentCount": 2356,
       "duration": "PT26S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-17T04:32:08.704619",
-      "engagementScore": 29.02
+      "collectedAt": "2026-12-18T03:49:35.961438",
+      "engagementScore": 28.89
+    },
+    {
+      "platform": "youtube",
+      "id": "-1a1kmNQ3zs",
+      "title": "120 Bricks This Time, Still One Gap Left 🧱 | Satisfying 3D Loop #oddlysatisfying",
+      "description": "A hundred and twenty tiny toy bricks this time… surely that's enough to seal the gap? They click in ring by ring from the edge to ...",
+      "thumbnail": "https://i.ytimg.com/vi/-1a1kmNQ3zs/hqdefault.jpg",
+      "channel": "Oddlume",
+      "publishedAt": "2026-12-12T13:00:09Z",
+      "url": "https://www.youtube.com/watch?v=-1a1kmNQ3zs",
+      "viewCount": 3070538,
+      "likeCount": 8480,
+      "commentCount": 11,
+      "duration": "PT9S",
+      "keyword": "blender motion graphics",
+      "collectedAt": "2026-12-18T03:49:36.848787",
+      "engagementScore": 2.77
     },
     {
       "platform": "youtube",
@@ -81,13 +98,47 @@
       "channel": "Abdulaziz-Edits",
       "publishedAt": "2026-11-24T15:30:08Z",
       "url": "https://www.youtube.com/watch?v=-HyD6mt3Q64",
-      "viewCount": 2947071,
-      "likeCount": 94448,
+      "viewCount": 2948166,
+      "likeCount": 94443,
       "commentCount": 440,
       "duration": "PT57S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-17T04:32:08.704622",
-      "engagementScore": 32.35
+      "collectedAt": "2026-12-18T03:49:35.961441",
+      "engagementScore": 32.33
+    },
+    {
+      "platform": "youtube",
+      "id": "pnJhUyvjVQk",
+      "title": "&quot;Friendship saves them in darkness&quot; | Steps | Headlights (feat. KIDDO) #steps #shorts #trending",
+      "description": "\"Friendship saves them in darkness\" | Steps | Headlights (feat. KIDDO) #steps #shorts ALL Credits: Movie: Steps. (2026) ...",
+      "thumbnail": "https://i.ytimg.com/vi/pnJhUyvjVQk/hqdefault.jpg",
+      "channel": "atlas check ",
+      "publishedAt": "2026-11-23T15:23:14Z",
+      "url": "https://www.youtube.com/watch?v=pnJhUyvjVQk",
+      "viewCount": 2791575,
+      "likeCount": 34257,
+      "commentCount": 121,
+      "duration": "PT44S",
+      "keyword": "after effects animation",
+      "collectedAt": "2026-12-18T03:49:35.961444",
+      "engagementScore": 12.36
+    },
+    {
+      "platform": "youtube",
+      "id": "DqJv5m-Tr6s",
+      "title": "Introducing GPT-6.3 Astra",
+      "description": "GPT-6.3 Astra is building things end to end no model could complete before. Including this video. It advances the frontier across ...",
+      "thumbnail": "https://i.ytimg.com/vi/DqJv5m-Tr6s/hqdefault.jpg",
+      "channel": "OpenAI",
+      "publishedAt": "2026-12-11T18:59:32Z",
+      "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+      "viewCount": 2684811,
+      "likeCount": 39671,
+      "commentCount": 2897,
+      "duration": "PT2M10S",
+      "keyword": "blender motion graphics",
+      "collectedAt": "2026-12-18T03:49:36.848778",
+      "engagementScore": 16.93
     },
     {
       "platform": "youtube",
@@ -98,30 +149,13 @@
       "channel": "Meta Tamim",
       "publishedAt": "2026-11-19T16:08:48Z",
       "url": "https://www.youtube.com/watch?v=4XI03wB-q5s",
-      "viewCount": 2307227,
+      "viewCount": 2307368,
       "likeCount": 0,
       "commentCount": 189,
       "duration": "PT37S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-17T04:32:08.704625",
+      "collectedAt": "2026-12-18T03:49:35.961446",
       "engagementScore": 0.16
-    },
-    {
-      "platform": "youtube",
-      "id": "ypJlTXgkGek",
-      "title": "Tobey Maguire Spider-Man vs X-Men (3D Animation)",
-      "description": "After two months of work, it's finally LIVE! with all the leaks and rumors about tobey maguire coming back for avengers: doomsday, ...",
-      "thumbnail": "https://i.ytimg.com/vi/ypJlTXgkGek/hqdefault.jpg",
-      "channel": "BC-Studio",
-      "publishedAt": "2026-11-20T09:58:11Z",
-      "url": "https://www.youtube.com/watch?v=ypJlTXgkGek",
-      "viewCount": 2152265,
-      "likeCount": 37327,
-      "commentCount": 1453,
-      "duration": "PT1M27S",
-      "keyword": "after effects animation",
-      "collectedAt": "2026-12-17T04:32:08.704628",
-      "engagementScore": 18.69
     },
     {
       "platform": "youtube",
@@ -132,13 +166,13 @@
       "channel": "FicTic_Editz",
       "publishedAt": "2026-11-25T06:01:48Z",
       "url": "https://www.youtube.com/watch?v=7IWpQw7cOj8",
-      "viewCount": 1558580,
-      "likeCount": 80395,
-      "commentCount": 2960,
+      "viewCount": 1595249,
+      "likeCount": 81344,
+      "commentCount": 2984,
       "duration": "PT26S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-17T04:32:08.704633",
-      "engagementScore": 55.38
+      "collectedAt": "2026-12-18T03:49:35.961451",
+      "engagementScore": 54.73
     },
     {
       "platform": "youtube",
@@ -149,13 +183,13 @@
       "channel": "Abdulaziz-Edits",
       "publishedAt": "2026-11-26T16:04:52Z",
       "url": "https://www.youtube.com/watch?v=Y2gTALrWrVs",
-      "viewCount": 1304940,
-      "likeCount": 32862,
-      "commentCount": 418,
+      "viewCount": 1308251,
+      "likeCount": 32911,
+      "commentCount": 421,
       "duration": "PT58S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-17T04:32:08.704630",
-      "engagementScore": 25.82
+      "collectedAt": "2026-12-18T03:49:35.961449",
+      "engagementScore": 25.8
     },
     {
       "platform": "youtube",
@@ -166,13 +200,13 @@
       "channel": "Daksh Craft yt ",
       "publishedAt": "2026-12-09T14:37:43Z",
       "url": "https://www.youtube.com/watch?v=n83nYrJR8Kc",
-      "viewCount": 1142287,
-      "likeCount": 4682,
+      "viewCount": 1172438,
+      "likeCount": 4791,
       "commentCount": 2,
       "duration": "PT22S",
       "keyword": "3d motion design",
-      "collectedAt": "2026-12-17T04:32:09.858914",
-      "engagementScore": 4.1
+      "collectedAt": "2026-12-18T03:49:37.246161",
+      "engagementScore": 4.09
     },
     {
       "platform": "youtube",
@@ -183,13 +217,13 @@
       "channel": "Goretska AI",
       "publishedAt": "2026-11-30T23:58:15Z",
       "url": "https://www.youtube.com/watch?v=JmR5zS42Bt8",
-      "viewCount": 1134825,
-      "likeCount": 30889,
-      "commentCount": 10744,
+      "viewCount": 1154697,
+      "likeCount": 31390,
+      "commentCount": 10907,
       "duration": "PT22M25S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-17T04:32:09.491652",
-      "engagementScore": 46.15
+      "collectedAt": "2026-12-18T03:49:36.848790",
+      "engagementScore": 46.08
     },
     {
       "platform": "youtube",
@@ -200,13 +234,13 @@
       "channel": "Goretska AI",
       "publishedAt": "2026-11-30T23:58:15Z",
       "url": "https://www.youtube.com/watch?v=JmR5zS42Bt8",
-      "viewCount": 1134825,
-      "likeCount": 30889,
-      "commentCount": 10744,
+      "viewCount": 1154697,
+      "likeCount": 31390,
+      "commentCount": 10907,
       "duration": "PT22M25S",
       "keyword": "3d motion design",
-      "collectedAt": "2026-12-17T04:32:09.858900",
-      "engagementScore": 46.15
+      "collectedAt": "2026-12-18T03:49:37.246151",
+      "engagementScore": 46.08
     },
     {
       "platform": "youtube",
@@ -217,30 +251,13 @@
       "channel": "Fireknight99",
       "publishedAt": "2026-11-19T14:49:58Z",
       "url": "https://www.youtube.com/watch?v=9JGnzzoYEac",
-      "viewCount": 1094284,
-      "likeCount": 639,
+      "viewCount": 1113049,
+      "likeCount": 649,
       "commentCount": 0,
       "duration": "P0D",
       "keyword": "cinema 4d motion",
-      "collectedAt": "2026-12-17T04:32:09.057256",
+      "collectedAt": "2026-12-18T03:49:36.406692",
       "engagementScore": 0.58
-    },
-    {
-      "platform": "youtube",
-      "id": "0etaXpMtbs0",
-      "title": "Prime Mode: ON... 💀🔥 | Despicable Me Edit | FUNK GAMBLE (Super Slowed) #prime #despicableme #fyp",
-      "description": "Music: FUNK GAMBLE (Super Slowed) - RVNGE Editing Software: After Effects 2020 • Copyright Disclaimer: This video was ...",
-      "thumbnail": "https://i.ytimg.com/vi/0etaXpMtbs0/hqdefault.jpg",
-      "channel": "Eagle Stan",
-      "publishedAt": "2026-12-03T12:00:25Z",
-      "url": "https://www.youtube.com/watch?v=0etaXpMtbs0",
-      "viewCount": 1071750,
-      "likeCount": 56226,
-      "commentCount": 1195,
-      "duration": "PT35S",
-      "keyword": "after effects animation",
-      "collectedAt": "2026-12-17T04:32:08.704642",
-      "engagementScore": 54.69
     },
     {
       "platform": "youtube",
@@ -251,13 +268,30 @@
       "channel": "Space Cinema",
       "publishedAt": "2026-11-22T12:54:00Z",
       "url": "https://www.youtube.com/watch?v=NsDKcOtWIlw",
-      "viewCount": 1056758,
-      "likeCount": 21884,
-      "commentCount": 72,
+      "viewCount": 1092053,
+      "likeCount": 22567,
+      "commentCount": 75,
       "duration": "PT2M35S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-17T04:32:08.704637",
-      "engagementScore": 20.84
+      "collectedAt": "2026-12-18T03:49:35.961482",
+      "engagementScore": 20.8
+    },
+    {
+      "platform": "youtube",
+      "id": "0etaXpMtbs0",
+      "title": "Prime Mode: ON... 💀🔥 | Despicable Me Edit | FUNK GAMBLE (Super Slowed) #prime #despicableme #fyp",
+      "description": "Music: FUNK GAMBLE (Super Slowed) - RVNGE Editing Software: After Effects 2020 • Copyright Disclaimer: This video was ...",
+      "thumbnail": "https://i.ytimg.com/vi/0etaXpMtbs0/hqdefault.jpg",
+      "channel": "Eagle Stan",
+      "publishedAt": "2026-12-03T12:00:25Z",
+      "url": "https://www.youtube.com/watch?v=0etaXpMtbs0",
+      "viewCount": 1086927,
+      "likeCount": 56614,
+      "commentCount": 1201,
+      "duration": "PT35S",
+      "keyword": "after effects animation",
+      "collectedAt": "2026-12-18T03:49:35.961486",
+      "engagementScore": 54.3
     },
     {
       "platform": "youtube",
@@ -268,64 +302,13 @@
       "channel": "miles.film75",
       "publishedAt": "2026-11-21T07:37:04Z",
       "url": "https://www.youtube.com/watch?v=exz7jt4qfmQ",
-      "viewCount": 931311,
-      "likeCount": 10526,
+      "viewCount": 931329,
+      "likeCount": 10522,
       "commentCount": 26,
       "duration": "PT2M49S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-17T04:32:08.704639",
-      "engagementScore": 11.36
-    },
-    {
-      "platform": "youtube",
-      "id": "RUvBl4vH3OQ",
-      "title": "I Built a FREE App CapCut Should Be Scared Of",
-      "description": "The app is free https://dinoctor.com/?from=youtube Dinoctor is a CapCut alternative for creating faceless YouTube videos.",
-      "thumbnail": "https://i.ytimg.com/vi/RUvBl4vH3OQ/hqdefault.jpg",
-      "channel": "Davinci",
-      "publishedAt": "2026-12-01T12:33:28Z",
-      "url": "https://www.youtube.com/watch?v=RUvBl4vH3OQ",
-      "viewCount": 798661,
-      "likeCount": 19941,
-      "commentCount": 4995,
-      "duration": "PT10M59S",
-      "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-17T04:32:09.491670",
-      "engagementScore": 37.48
-    },
-    {
-      "platform": "youtube",
-      "id": "RUvBl4vH3OQ",
-      "title": "I Built a FREE App CapCut Should Be Scared Of",
-      "description": "The app is free https://dinoctor.com/?from=youtube Dinoctor is a CapCut alternative for creating faceless YouTube videos.",
-      "thumbnail": "https://i.ytimg.com/vi/RUvBl4vH3OQ/hqdefault.jpg",
-      "channel": "Davinci",
-      "publishedAt": "2026-12-01T12:33:28Z",
-      "url": "https://www.youtube.com/watch?v=RUvBl4vH3OQ",
-      "viewCount": 798661,
-      "likeCount": 19941,
-      "commentCount": 4995,
-      "duration": "PT10M59S",
-      "keyword": "3d motion design",
-      "collectedAt": "2026-12-17T04:32:09.858917",
-      "engagementScore": 37.48
-    },
-    {
-      "platform": "youtube",
-      "id": "VAhlRFy6VpQ",
-      "title": "box monster #3danimation #3danimation #3d #funny #blender #shorts #usa #inde #indonisie #bangladech",
-      "description": "3danimationfilm​ #CuteBoxes​ #3DBoxes​ #cinema4d​ #C4DAnimation​ #CGI​ #visualart​ #Emotional3D​ ...",
-      "thumbnail": "https://i.ytimg.com/vi/VAhlRFy6VpQ/hqdefault.jpg",
-      "channel": "za 3d",
-      "publishedAt": "2026-12-05T09:34:02Z",
-      "url": "https://www.youtube.com/watch?v=VAhlRFy6VpQ",
-      "viewCount": 758372,
-      "likeCount": 3538,
-      "commentCount": 4,
-      "duration": "PT21S",
-      "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-17T04:32:09.491673",
-      "engagementScore": 4.68
+      "collectedAt": "2026-12-18T03:49:35.961489",
+      "engagementScore": 11.35
     },
     {
       "platform": "youtube",
@@ -336,47 +319,64 @@
       "channel": "SimRush3D",
       "publishedAt": "2026-12-12T11:30:13Z",
       "url": "https://www.youtube.com/watch?v=1aj7jCBLC-c",
-      "viewCount": 748279,
-      "likeCount": 1935,
+      "viewCount": 854502,
+      "likeCount": 2190,
       "commentCount": 4,
       "duration": "PT5S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-17T04:32:09.491677",
-      "engagementScore": 2.6
+      "collectedAt": "2026-12-18T03:49:36.848796",
+      "engagementScore": 2.57
     },
     {
       "platform": "youtube",
-      "id": "uRcArQJO9yI",
-      "title": "Un bosque enorme con árboles de imagen (sin quemar la PC)",
-      "description": "Reemplazo un árbol 3D por una imagen del mismo con su mapa de normales, para que reaccione a la luz. Así armo un bosque ...",
-      "thumbnail": "https://i.ytimg.com/vi/uRcArQJO9yI/hqdefault.jpg",
-      "channel": "Alinwan Studios",
-      "publishedAt": "2026-11-17T20:30:19Z",
-      "url": "https://www.youtube.com/watch?v=uRcArQJO9yI",
-      "viewCount": 570772,
-      "likeCount": 30221,
-      "commentCount": 233,
-      "duration": "PT1M11S",
+      "id": "RUvBl4vH3OQ",
+      "title": "I Built a FREE App CapCut Should Be Scared Of",
+      "description": "The app is free https://dinoctor.com/?from=youtube Dinoctor is a CapCut alternative for creating faceless YouTube videos.",
+      "thumbnail": "https://i.ytimg.com/vi/RUvBl4vH3OQ/hqdefault.jpg",
+      "channel": "Davinci",
+      "publishedAt": "2026-12-01T12:33:28Z",
+      "url": "https://www.youtube.com/watch?v=RUvBl4vH3OQ",
+      "viewCount": 807356,
+      "likeCount": 20155,
+      "commentCount": 5020,
+      "duration": "PT10M59S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-17T04:32:09.491667",
-      "engagementScore": 53.76
+      "collectedAt": "2026-12-18T03:49:36.848792",
+      "engagementScore": 37.4
     },
     {
       "platform": "youtube",
-      "id": "tyJK0rgwvFg",
-      "title": "Endless Egg Drop Loop 🥚✨",
-      "description": "Colorful eggs bounce and tumble into a vibrant grid, filling the space with a satisfying mix of colors and motion. Watch them fall ...",
-      "thumbnail": "https://i.ytimg.com/vi/tyJK0rgwvFg/hqdefault.jpg",
-      "channel": "Loop Cab",
-      "publishedAt": "2026-12-12T09:16:41Z",
-      "url": "https://www.youtube.com/watch?v=tyJK0rgwvFg",
-      "viewCount": 481825,
-      "likeCount": 2191,
-      "commentCount": 3,
-      "duration": "PT17S",
+      "id": "RUvBl4vH3OQ",
+      "title": "I Built a FREE App CapCut Should Be Scared Of",
+      "description": "The app is free https://dinoctor.com/?from=youtube Dinoctor is a CapCut alternative for creating faceless YouTube videos.",
+      "thumbnail": "https://i.ytimg.com/vi/RUvBl4vH3OQ/hqdefault.jpg",
+      "channel": "Davinci",
+      "publishedAt": "2026-12-01T12:33:28Z",
+      "url": "https://www.youtube.com/watch?v=RUvBl4vH3OQ",
+      "viewCount": 807356,
+      "likeCount": 20155,
+      "commentCount": 5020,
+      "duration": "PT10M59S",
+      "keyword": "3d motion design",
+      "collectedAt": "2026-12-18T03:49:37.246163",
+      "engagementScore": 37.4
+    },
+    {
+      "platform": "youtube",
+      "id": "VAhlRFy6VpQ",
+      "title": "box monster #3danimation #3danimation #3d #funny #blender #shorts #usa #inde #indonisie #bangladech",
+      "description": "3danimationfilm​ #CuteBoxes​ #3DBoxes​ #cinema4d​ #C4DAnimation​ #CGI​ #visualart​ #Emotional3D​ ...",
+      "thumbnail": "https://i.ytimg.com/vi/VAhlRFy6VpQ/hqdefault.jpg",
+      "channel": "za 3d",
+      "publishedAt": "2026-12-05T09:34:02Z",
+      "url": "https://www.youtube.com/watch?v=VAhlRFy6VpQ",
+      "viewCount": 794580,
+      "likeCount": 3765,
+      "commentCount": 4,
+      "duration": "PT21S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-17T04:32:09.491685",
-      "engagementScore": 4.56
+      "collectedAt": "2026-12-18T03:49:36.848794",
+      "engagementScore": 4.75
     }
   ],
   "topEngagement": [
@@ -389,13 +389,13 @@
       "channel": "FicTic_Editz",
       "publishedAt": "2026-11-25T06:01:48Z",
       "url": "https://www.youtube.com/watch?v=7IWpQw7cOj8",
-      "viewCount": 1558580,
-      "likeCount": 80395,
-      "commentCount": 2960,
+      "viewCount": 1595249,
+      "likeCount": 81344,
+      "commentCount": 2984,
       "duration": "PT26S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-17T04:32:08.704633",
-      "engagementScore": 55.38
+      "collectedAt": "2026-12-18T03:49:35.961451",
+      "engagementScore": 54.73
     },
     {
       "platform": "youtube",
@@ -406,30 +406,13 @@
       "channel": "Eagle Stan",
       "publishedAt": "2026-12-03T12:00:25Z",
       "url": "https://www.youtube.com/watch?v=0etaXpMtbs0",
-      "viewCount": 1071750,
-      "likeCount": 56226,
-      "commentCount": 1195,
+      "viewCount": 1086927,
+      "likeCount": 56614,
+      "commentCount": 1201,
       "duration": "PT35S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-17T04:32:08.704642",
-      "engagementScore": 54.69
-    },
-    {
-      "platform": "youtube",
-      "id": "uRcArQJO9yI",
-      "title": "Un bosque enorme con árboles de imagen (sin quemar la PC)",
-      "description": "Reemplazo un árbol 3D por una imagen del mismo con su mapa de normales, para que reaccione a la luz. Así armo un bosque ...",
-      "thumbnail": "https://i.ytimg.com/vi/uRcArQJO9yI/hqdefault.jpg",
-      "channel": "Alinwan Studios",
-      "publishedAt": "2026-11-17T20:30:19Z",
-      "url": "https://www.youtube.com/watch?v=uRcArQJO9yI",
-      "viewCount": 570772,
-      "likeCount": 30221,
-      "commentCount": 233,
-      "duration": "PT1M11S",
-      "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-17T04:32:09.491667",
-      "engagementScore": 53.76
+      "collectedAt": "2026-12-18T03:49:35.961486",
+      "engagementScore": 54.3
     },
     {
       "platform": "youtube",
@@ -440,13 +423,13 @@
       "channel": "Goretska AI",
       "publishedAt": "2026-11-30T23:58:15Z",
       "url": "https://www.youtube.com/watch?v=JmR5zS42Bt8",
-      "viewCount": 1134825,
-      "likeCount": 30889,
-      "commentCount": 10744,
+      "viewCount": 1154697,
+      "likeCount": 31390,
+      "commentCount": 10907,
       "duration": "PT22M25S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-17T04:32:09.491652",
-      "engagementScore": 46.15
+      "collectedAt": "2026-12-18T03:49:36.848790",
+      "engagementScore": 46.08
     },
     {
       "platform": "youtube",
@@ -457,13 +440,13 @@
       "channel": "Goretska AI",
       "publishedAt": "2026-11-30T23:58:15Z",
       "url": "https://www.youtube.com/watch?v=JmR5zS42Bt8",
-      "viewCount": 1134825,
-      "likeCount": 30889,
-      "commentCount": 10744,
+      "viewCount": 1154697,
+      "likeCount": 31390,
+      "commentCount": 10907,
       "duration": "PT22M25S",
       "keyword": "3d motion design",
-      "collectedAt": "2026-12-17T04:32:09.858900",
-      "engagementScore": 46.15
+      "collectedAt": "2026-12-18T03:49:37.246151",
+      "engagementScore": 46.08
     },
     {
       "platform": "youtube",
@@ -474,13 +457,13 @@
       "channel": "Davinci",
       "publishedAt": "2026-12-01T12:33:28Z",
       "url": "https://www.youtube.com/watch?v=RUvBl4vH3OQ",
-      "viewCount": 798661,
-      "likeCount": 19941,
-      "commentCount": 4995,
+      "viewCount": 807356,
+      "likeCount": 20155,
+      "commentCount": 5020,
       "duration": "PT10M59S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-17T04:32:09.491670",
-      "engagementScore": 37.48
+      "collectedAt": "2026-12-18T03:49:36.848792",
+      "engagementScore": 37.4
     },
     {
       "platform": "youtube",
@@ -491,13 +474,13 @@
       "channel": "Davinci",
       "publishedAt": "2026-12-01T12:33:28Z",
       "url": "https://www.youtube.com/watch?v=RUvBl4vH3OQ",
-      "viewCount": 798661,
-      "likeCount": 19941,
-      "commentCount": 4995,
+      "viewCount": 807356,
+      "likeCount": 20155,
+      "commentCount": 5020,
       "duration": "PT10M59S",
       "keyword": "3d motion design",
-      "collectedAt": "2026-12-17T04:32:09.858917",
-      "engagementScore": 37.48
+      "collectedAt": "2026-12-18T03:49:37.246163",
+      "engagementScore": 37.4
     },
     {
       "platform": "youtube",
@@ -508,13 +491,13 @@
       "channel": "Abdulaziz-Edits",
       "publishedAt": "2026-11-24T15:30:08Z",
       "url": "https://www.youtube.com/watch?v=-HyD6mt3Q64",
-      "viewCount": 2947071,
-      "likeCount": 94448,
+      "viewCount": 2948166,
+      "likeCount": 94443,
       "commentCount": 440,
       "duration": "PT57S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-17T04:32:08.704622",
-      "engagementScore": 32.35
+      "collectedAt": "2026-12-18T03:49:35.961441",
+      "engagementScore": 32.33
     },
     {
       "platform": "youtube",
@@ -525,13 +508,13 @@
       "channel": "XUCHIHA",
       "publishedAt": "2026-11-26T13:57:04Z",
       "url": "https://www.youtube.com/watch?v=-fWfbeWkYgE",
-      "viewCount": 4254229,
-      "likeCount": 118843,
-      "commentCount": 2311,
+      "viewCount": 4359542,
+      "likeCount": 121244,
+      "commentCount": 2356,
       "duration": "PT26S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-17T04:32:08.704619",
-      "engagementScore": 29.02
+      "collectedAt": "2026-12-18T03:49:35.961438",
+      "engagementScore": 28.89
     },
     {
       "platform": "youtube",
@@ -542,19 +525,36 @@
       "channel": "Abdulaziz-Edits",
       "publishedAt": "2026-11-26T16:04:52Z",
       "url": "https://www.youtube.com/watch?v=Y2gTALrWrVs",
-      "viewCount": 1304940,
-      "likeCount": 32862,
-      "commentCount": 418,
+      "viewCount": 1308251,
+      "likeCount": 32911,
+      "commentCount": 421,
       "duration": "PT58S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-17T04:32:08.704630",
-      "engagementScore": 25.82
+      "collectedAt": "2026-12-18T03:49:35.961449",
+      "engagementScore": 25.8
+    },
+    {
+      "platform": "youtube",
+      "id": "gI1ibw26nec",
+      "title": "You Should Learn Motion Graphics in Blender 2027",
+      "description": "There is a lot that goes into learning motion graphics in Blender. In this video I will show you things i think you should learn to ...",
+      "thumbnail": "https://i.ytimg.com/vi/gI1ibw26nec/hqdefault.jpg",
+      "channel": "Ducky 3D",
+      "publishedAt": "2026-11-19T17:00:09Z",
+      "url": "https://www.youtube.com/watch?v=gI1ibw26nec",
+      "viewCount": 45641,
+      "likeCount": 1050,
+      "commentCount": 54,
+      "duration": "PT10M48S",
+      "keyword": "motion design trends",
+      "collectedAt": "2026-12-18T03:49:35.568233",
+      "engagementScore": 25.37
     }
   ],
   "summary": {
     "youtubeVideos": 50,
     "vimeoVideos": 0,
-    "totalViews": 40166987,
-    "avgEngagement": 17.35
+    "totalViews": 46443594,
+    "avgEngagement": 15.81
   }
 }
