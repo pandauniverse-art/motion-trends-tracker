@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T05:25:50.112067",
+  "lastUpdated": "2026-12-23T04:40:54.812003",
   "totalVideos": 50,
   "keywordTrends": [
     {
@@ -30,7 +30,7 @@
   "platformStats": {
     "youtube": {
       "count": 50,
-      "totalViews": 196942701
+      "totalViews": 191293576
     },
     "vimeo": {
       "count": 0,
@@ -47,13 +47,13 @@
       "channel": "Oddlume",
       "publishedAt": "2026-12-15T13:00:05Z",
       "url": "https://www.youtube.com/watch?v=jV-fTHgKU6Y",
-      "viewCount": 41240060,
-      "likeCount": 106519,
-      "commentCount": 241,
+      "viewCount": 41474910,
+      "likeCount": 107203,
+      "commentCount": 243,
       "duration": "PT9S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-22T05:25:06.320448",
-      "engagementScore": 2.59
+      "collectedAt": "2026-12-23T04:40:14.859400",
+      "engagementScore": 2.6
     },
     {
       "platform": "youtube",
@@ -64,13 +64,13 @@
       "channel": "Oddlume",
       "publishedAt": "2026-12-15T13:00:05Z",
       "url": "https://www.youtube.com/watch?v=jV-fTHgKU6Y",
-      "viewCount": 41240060,
-      "likeCount": 106519,
-      "commentCount": 241,
+      "viewCount": 41474910,
+      "likeCount": 107203,
+      "commentCount": 243,
       "duration": "PT9S",
       "keyword": "3d motion design",
-      "collectedAt": "2026-12-22T05:25:06.705507",
-      "engagementScore": 2.59
+      "collectedAt": "2026-12-23T04:40:15.253552",
+      "engagementScore": 2.6
     },
     {
       "platform": "youtube",
@@ -81,13 +81,13 @@
       "channel": "Oddlume",
       "publishedAt": "2026-12-18T13:00:28Z",
       "url": "https://www.youtube.com/watch?v=mx_89Vcytag",
-      "viewCount": 31884431,
-      "likeCount": 89891,
-      "commentCount": 336,
+      "viewCount": 32400055,
+      "likeCount": 91695,
+      "commentCount": 347,
       "duration": "PT9S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-22T05:25:06.320463",
-      "engagementScore": 2.84
+      "collectedAt": "2026-12-23T04:40:14.859414",
+      "engagementScore": 2.85
     },
     {
       "platform": "youtube",
@@ -98,30 +98,13 @@
       "channel": "Endless Render",
       "publishedAt": "2026-12-20T05:00:10Z",
       "url": "https://www.youtube.com/watch?v=eOkqPpGjrwI",
-      "viewCount": 16805781,
-      "likeCount": 47139,
-      "commentCount": 66,
+      "viewCount": 17358142,
+      "likeCount": 48453,
+      "commentCount": 68,
       "duration": "PT9S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-22T05:25:06.320466",
-      "engagementScore": 2.81
-    },
-    {
-      "platform": "youtube",
-      "id": "eTbMc0OVVxM",
-      "title": "I 3D Printed a Car Sliding Sideways Into the Tightest Parking Spot in 3D 🚗",
-      "description": "Every layer of the print is one frame of the animation — the motion is built into the G-code itself. Timelapse art that animates as it ...",
-      "thumbnail": "https://i.ytimg.com/vi/eTbMc0OVVxM/hqdefault.jpg",
-      "channel": "Layer Frames",
-      "publishedAt": "2026-12-13T23:00:38Z",
-      "url": "https://www.youtube.com/watch?v=eTbMc0OVVxM",
-      "viewCount": 9019436,
-      "likeCount": 72584,
-      "commentCount": 229,
-      "duration": "PT11S",
-      "keyword": "3d motion design",
-      "collectedAt": "2026-12-22T05:25:06.705521",
-      "engagementScore": 8.1
+      "collectedAt": "2026-12-23T04:40:14.859418",
+      "engagementScore": 2.8
     },
     {
       "platform": "youtube",
@@ -132,13 +115,13 @@
       "channel": "Loop Cab",
       "publishedAt": "2026-12-14T15:34:43Z",
       "url": "https://www.youtube.com/watch?v=jvSpK-rsS6Y",
-      "viewCount": 8003853,
-      "likeCount": 18546,
-      "commentCount": 31,
+      "viewCount": 8700018,
+      "likeCount": 20247,
+      "commentCount": 34,
       "duration": "PT8S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-22T05:25:06.320469",
-      "engagementScore": 2.32
+      "collectedAt": "2026-12-23T04:40:14.859420",
+      "engagementScore": 2.34
     },
     {
       "platform": "youtube",
@@ -149,13 +132,13 @@
       "channel": "Loop Cab",
       "publishedAt": "2026-12-14T15:34:43Z",
       "url": "https://www.youtube.com/watch?v=jvSpK-rsS6Y",
-      "viewCount": 8003853,
-      "likeCount": 18546,
-      "commentCount": 31,
+      "viewCount": 8700018,
+      "likeCount": 20247,
+      "commentCount": 34,
       "duration": "PT8S",
       "keyword": "3d motion design",
-      "collectedAt": "2026-12-22T05:25:06.705524",
-      "engagementScore": 2.32
+      "collectedAt": "2026-12-23T04:40:15.253563",
+      "engagementScore": 2.34
     },
     {
       "platform": "youtube",
@@ -166,13 +149,13 @@
       "channel": "XUCHIHA",
       "publishedAt": "2026-11-26T13:57:04Z",
       "url": "https://www.youtube.com/watch?v=-fWfbeWkYgE",
-      "viewCount": 4719764,
-      "likeCount": 129877,
-      "commentCount": 2508,
+      "viewCount": 4883684,
+      "likeCount": 132871,
+      "commentCount": 2563,
       "duration": "PT26S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-22T05:25:05.489843",
-      "engagementScore": 28.58
+      "collectedAt": "2026-12-23T04:40:14.024669",
+      "engagementScore": 28.26
     },
     {
       "platform": "youtube",
@@ -183,30 +166,13 @@
       "channel": "super boo studio",
       "publishedAt": "2026-12-13T18:30:03Z",
       "url": "https://www.youtube.com/watch?v=oBdsNTEryac",
-      "viewCount": 4169341,
-      "likeCount": 11855,
-      "commentCount": 6,
+      "viewCount": 4206232,
+      "likeCount": 11949,
+      "commentCount": 7,
       "duration": "PT13S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-22T05:25:06.320475",
-      "engagementScore": 2.85
-    },
-    {
-      "platform": "youtube",
-      "id": "pnJhUyvjVQk",
-      "title": "&quot;Friendship saves them in darkness&quot; | Steps | Headlights (feat. KIDDO) #steps #shorts #trending",
-      "description": "\"Friendship saves them in darkness\" | Steps | Headlights (feat. KIDDO) #steps #shorts ALL Credits: Movie: Steps. (2026) ...",
-      "thumbnail": "https://i.ytimg.com/vi/pnJhUyvjVQk/hqdefault.jpg",
-      "channel": "atlas check ",
-      "publishedAt": "2026-11-23T15:23:14Z",
-      "url": "https://www.youtube.com/watch?v=pnJhUyvjVQk",
-      "viewCount": 3134291,
-      "likeCount": 38276,
-      "commentCount": 128,
-      "duration": "PT44S",
-      "keyword": "after effects animation",
-      "collectedAt": "2026-12-22T05:25:05.489862",
-      "engagementScore": 12.29
+      "collectedAt": "2026-12-23T04:40:14.859427",
+      "engagementScore": 2.84
     },
     {
       "platform": "youtube",
@@ -217,13 +183,30 @@
       "channel": "OpenAI",
       "publishedAt": "2026-12-11T18:59:32Z",
       "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
-      "viewCount": 3094328,
-      "likeCount": 42421,
-      "commentCount": 2994,
+      "viewCount": 3183820,
+      "likeCount": 43044,
+      "commentCount": 3016,
       "duration": "PT2M10S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-22T05:25:06.320472",
-      "engagementScore": 15.64
+      "collectedAt": "2026-12-23T04:40:14.859424",
+      "engagementScore": 15.41
+    },
+    {
+      "platform": "youtube",
+      "id": "pnJhUyvjVQk",
+      "title": "&quot;Friendship saves them in darkness&quot; | Steps | Headlights (feat. KIDDO) #steps #shorts #trending",
+      "description": "\"Friendship saves them in darkness\" | Steps | Headlights (feat. KIDDO) #steps #shorts ALL Credits: Movie: Steps. (2026) ...",
+      "thumbnail": "https://i.ytimg.com/vi/pnJhUyvjVQk/hqdefault.jpg",
+      "channel": "atlas check ",
+      "publishedAt": "2026-11-23T15:23:14Z",
+      "url": "https://www.youtube.com/watch?v=pnJhUyvjVQk",
+      "viewCount": 3175799,
+      "likeCount": 38873,
+      "commentCount": 128,
+      "duration": "PT44S",
+      "keyword": "after effects animation",
+      "collectedAt": "2026-12-23T04:40:14.024686",
+      "engagementScore": 12.32
     },
     {
       "platform": "youtube",
@@ -234,30 +217,13 @@
       "channel": "Abdulaziz-Edits",
       "publishedAt": "2026-11-24T15:30:08Z",
       "url": "https://www.youtube.com/watch?v=-HyD6mt3Q64",
-      "viewCount": 2952736,
-      "likeCount": 94513,
+      "viewCount": 2953640,
+      "likeCount": 94539,
       "commentCount": 445,
       "duration": "PT57S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-22T05:25:05.489858",
+      "collectedAt": "2026-12-23T04:40:14.024682",
       "engagementScore": 32.31
-    },
-    {
-      "platform": "youtube",
-      "id": "cwGqjNb9d-s",
-      "title": "There Are 81 Spots but Only 80 Bricks 🧱 | Satisfying 3D Loop #oddlysatisfying",
-      "description": "Count the spots, then count the bricks… one is always missing. Eighty tiny toy bricks shower down and click in ring by ring from ...",
-      "thumbnail": "https://i.ytimg.com/vi/cwGqjNb9d-s/hqdefault.jpg",
-      "channel": "Oddlume",
-      "publishedAt": "2026-12-14T13:00:24Z",
-      "url": "https://www.youtube.com/watch?v=cwGqjNb9d-s",
-      "viewCount": 2873775,
-      "likeCount": 8745,
-      "commentCount": 15,
-      "duration": "PT9S",
-      "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-22T05:25:06.320478",
-      "engagementScore": 3.05
     },
     {
       "platform": "youtube",
@@ -268,13 +234,13 @@
       "channel": "Xreder",
       "publishedAt": "2026-12-17T07:53:09Z",
       "url": "https://www.youtube.com/watch?v=9srxsSlYqa8",
-      "viewCount": 2085701,
-      "likeCount": 6783,
+      "viewCount": 2163731,
+      "likeCount": 6950,
       "commentCount": 5,
       "duration": "PT11S",
       "keyword": "3d motion design",
-      "collectedAt": "2026-12-22T05:25:06.705528",
-      "engagementScore": 3.26
+      "collectedAt": "2026-12-23T04:40:15.253566",
+      "engagementScore": 3.22
     },
     {
       "platform": "youtube",
@@ -285,12 +251,12 @@
       "channel": "Gravitoy",
       "publishedAt": "2026-12-14T19:00:11Z",
       "url": "https://www.youtube.com/watch?v=APQ5yNVXI9E",
-      "viewCount": 1891885,
-      "likeCount": 5901,
+      "viewCount": 1950481,
+      "likeCount": 6085,
       "commentCount": 10,
       "duration": "PT8S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-22T05:25:06.320480",
+      "collectedAt": "2026-12-23T04:40:14.859430",
       "engagementScore": 3.13
     },
     {
@@ -302,13 +268,30 @@
       "channel": "Ssbbw Model",
       "publishedAt": "2026-12-16T02:50:11Z",
       "url": "https://www.youtube.com/watch?v=ooieWRI0ISQ",
-      "viewCount": 1744717,
+      "viewCount": 1748146,
       "likeCount": 0,
       "commentCount": 71,
       "duration": "PT31S",
       "keyword": "motion graphics 2024",
-      "collectedAt": "2026-12-22T05:25:04.708258",
+      "collectedAt": "2026-12-23T04:40:13.120195",
       "engagementScore": 0.08
+    },
+    {
+      "platform": "youtube",
+      "id": "-gArHDZFjps",
+      "title": "Under the Purple Lives a Yellow Town 💜",
+      "description": "Each layer leaves one gap, and the camera always finds it. The camera sinks through openings between tightly packed layers of ...",
+      "thumbnail": "https://i.ytimg.com/vi/-gArHDZFjps/hqdefault.jpg",
+      "channel": "Gravitoy",
+      "publishedAt": "2026-12-18T23:00:28Z",
+      "url": "https://www.youtube.com/watch?v=-gArHDZFjps",
+      "viewCount": 1392153,
+      "likeCount": 3695,
+      "commentCount": 5,
+      "duration": "PT7S",
+      "keyword": "blender motion graphics",
+      "collectedAt": "2026-12-23T04:40:14.859436",
+      "engagementScore": 2.66
     },
     {
       "platform": "youtube",
@@ -319,12 +302,12 @@
       "channel": "Abdulaziz-Edits",
       "publishedAt": "2026-11-26T16:04:52Z",
       "url": "https://www.youtube.com/watch?v=Y2gTALrWrVs",
-      "viewCount": 1324050,
-      "likeCount": 33265,
-      "commentCount": 430,
+      "viewCount": 1327123,
+      "likeCount": 33331,
+      "commentCount": 433,
       "duration": "PT58S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-22T05:25:05.489865",
+      "collectedAt": "2026-12-23T04:40:14.024689",
       "engagementScore": 25.77
     },
     {
@@ -336,13 +319,13 @@
       "channel": "Goretska AI",
       "publishedAt": "2026-11-30T23:58:15Z",
       "url": "https://www.youtube.com/watch?v=JmR5zS42Bt8",
-      "viewCount": 1242558,
-      "likeCount": 33576,
-      "commentCount": 11765,
+      "viewCount": 1266325,
+      "likeCount": 34211,
+      "commentCount": 12017,
       "duration": "PT22M25S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-22T05:25:06.320482",
-      "engagementScore": 45.96
+      "collectedAt": "2026-12-23T04:40:14.859433",
+      "engagementScore": 46.0
     },
     {
       "platform": "youtube",
@@ -353,13 +336,30 @@
       "channel": "Goretska AI",
       "publishedAt": "2026-11-30T23:58:15Z",
       "url": "https://www.youtube.com/watch?v=JmR5zS42Bt8",
-      "viewCount": 1242558,
-      "likeCount": 33576,
-      "commentCount": 11765,
+      "viewCount": 1266325,
+      "likeCount": 34211,
+      "commentCount": 12017,
       "duration": "PT22M25S",
       "keyword": "3d motion design",
-      "collectedAt": "2026-12-22T05:25:06.705531",
-      "engagementScore": 45.96
+      "collectedAt": "2026-12-23T04:40:15.253569",
+      "engagementScore": 46.0
+    },
+    {
+      "platform": "youtube",
+      "id": "WwP6Ol656Bo",
+      "title": "Alternate Ending to TADC Sideshow #tadc #glitchproductions #digitalcircus",
+      "description": "BUFF KINGER!!!! CREDITS! Animation -@Ianimation2010 Lighting -@NIF-T Motion graphics/Additional Rendering- @Plipagon ...",
+      "thumbnail": "https://i.ytimg.com/vi/WwP6Ol656Bo/hqdefault.jpg",
+      "channel": "Ianimation",
+      "publishedAt": "2026-12-17T19:43:03Z",
+      "url": "https://www.youtube.com/watch?v=WwP6Ol656Bo",
+      "viewCount": 1179524,
+      "likeCount": 19151,
+      "commentCount": 313,
+      "duration": "PT15S",
+      "keyword": "after effects animation",
+      "collectedAt": "2026-12-23T04:40:14.024695",
+      "engagementScore": 16.77
     },
     {
       "platform": "youtube",
@@ -370,18 +370,35 @@
       "channel": "Eagle Stan",
       "publishedAt": "2026-12-03T12:00:25Z",
       "url": "https://www.youtube.com/watch?v=0etaXpMtbs0",
-      "viewCount": 1151456,
-      "likeCount": 58431,
-      "commentCount": 1225,
+      "viewCount": 1164239,
+      "likeCount": 58812,
+      "commentCount": 1232,
       "duration": "PT35S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-22T05:25:05.489868",
-      "engagementScore": 52.87
+      "collectedAt": "2026-12-23T04:40:14.024692",
+      "engagementScore": 52.63
     }
   ],
   "topEngagement": [
     {
       "platform": "youtube",
+      "id": "sSK8SeQ2KUk",
+      "title": "Rangiku Christmas edit 🎄🧡🖤#bleach #rangiku #christmas #motiongraphics #typography",
+      "description": "Contact Me: Project file (AE): soon Telegram (Twixtors & resources): https://t.me/prov_soo TikTok: ...",
+      "thumbnail": "https://i.ytimg.com/vi/sSK8SeQ2KUk/hqdefault.jpg",
+      "channel": "Provsoo",
+      "publishedAt": "2026-12-15T16:37:47Z",
+      "url": "https://www.youtube.com/watch?v=sSK8SeQ2KUk",
+      "viewCount": 18862,
+      "likeCount": 1695,
+      "commentCount": 55,
+      "duration": "PT14S",
+      "keyword": "motion graphics 2024",
+      "collectedAt": "2026-12-23T04:40:13.120222",
+      "engagementScore": 95.7
+    },
+    {
+      "platform": "youtube",
       "id": "0etaXpMtbs0",
       "title": "Prime Mode: ON... 💀🔥 | Despicable Me Edit | FUNK GAMBLE (Super Slowed) #prime #despicableme #fyp",
       "description": "Music: FUNK GAMBLE (Super Slowed) - RVNGE Editing Software: After Effects 2020 • Copyright Disclaimer: This video was ...",
@@ -389,13 +406,13 @@
       "channel": "Eagle Stan",
       "publishedAt": "2026-12-03T12:00:25Z",
       "url": "https://www.youtube.com/watch?v=0etaXpMtbs0",
-      "viewCount": 1151456,
-      "likeCount": 58431,
-      "commentCount": 1225,
+      "viewCount": 1164239,
+      "likeCount": 58812,
+      "commentCount": 1232,
       "duration": "PT35S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-22T05:25:05.489868",
-      "engagementScore": 52.87
+      "collectedAt": "2026-12-23T04:40:14.024692",
+      "engagementScore": 52.63
     },
     {
       "platform": "youtube",
@@ -406,13 +423,13 @@
       "channel": "Goretska AI",
       "publishedAt": "2026-11-30T23:58:15Z",
       "url": "https://www.youtube.com/watch?v=JmR5zS42Bt8",
-      "viewCount": 1242558,
-      "likeCount": 33576,
-      "commentCount": 11765,
+      "viewCount": 1266325,
+      "likeCount": 34211,
+      "commentCount": 12017,
       "duration": "PT22M25S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-22T05:25:06.320482",
-      "engagementScore": 45.96
+      "collectedAt": "2026-12-23T04:40:14.859433",
+      "engagementScore": 46.0
     },
     {
       "platform": "youtube",
@@ -423,13 +440,13 @@
       "channel": "Goretska AI",
       "publishedAt": "2026-11-30T23:58:15Z",
       "url": "https://www.youtube.com/watch?v=JmR5zS42Bt8",
-      "viewCount": 1242558,
-      "likeCount": 33576,
-      "commentCount": 11765,
+      "viewCount": 1266325,
+      "likeCount": 34211,
+      "commentCount": 12017,
       "duration": "PT22M25S",
       "keyword": "3d motion design",
-      "collectedAt": "2026-12-22T05:25:06.705531",
-      "engagementScore": 45.96
+      "collectedAt": "2026-12-23T04:40:15.253569",
+      "engagementScore": 46.0
     },
     {
       "platform": "youtube",
@@ -440,12 +457,12 @@
       "channel": "Abdulaziz-Edits",
       "publishedAt": "2026-11-24T15:30:08Z",
       "url": "https://www.youtube.com/watch?v=-HyD6mt3Q64",
-      "viewCount": 2952736,
-      "likeCount": 94513,
+      "viewCount": 2953640,
+      "likeCount": 94539,
       "commentCount": 445,
       "duration": "PT57S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-22T05:25:05.489858",
+      "collectedAt": "2026-12-23T04:40:14.024682",
       "engagementScore": 32.31
     },
     {
@@ -457,13 +474,13 @@
       "channel": "XUCHIHA",
       "publishedAt": "2026-11-26T13:57:04Z",
       "url": "https://www.youtube.com/watch?v=-fWfbeWkYgE",
-      "viewCount": 4719764,
-      "likeCount": 129877,
-      "commentCount": 2508,
+      "viewCount": 4883684,
+      "likeCount": 132871,
+      "commentCount": 2563,
       "duration": "PT26S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-22T05:25:05.489843",
-      "engagementScore": 28.58
+      "collectedAt": "2026-12-23T04:40:14.024669",
+      "engagementScore": 28.26
     },
     {
       "platform": "youtube",
@@ -474,13 +491,13 @@
       "channel": "br1ant",
       "publishedAt": "2026-12-16T06:08:21Z",
       "url": "https://www.youtube.com/watch?v=5PRFj037iQ8",
-      "viewCount": 643072,
-      "likeCount": 16610,
-      "commentCount": 449,
+      "viewCount": 742268,
+      "likeCount": 18786,
+      "commentCount": 536,
       "duration": "PT17S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-22T05:25:05.489884",
-      "engagementScore": 27.23
+      "collectedAt": "2026-12-23T04:40:14.024704",
+      "engagementScore": 26.75
     },
     {
       "platform": "youtube",
@@ -491,12 +508,12 @@
       "channel": "Abdulaziz-Edits",
       "publishedAt": "2026-11-26T16:04:52Z",
       "url": "https://www.youtube.com/watch?v=Y2gTALrWrVs",
-      "viewCount": 1324050,
-      "likeCount": 33265,
-      "commentCount": 430,
+      "viewCount": 1327123,
+      "likeCount": 33331,
+      "commentCount": 433,
       "duration": "PT58S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-22T05:25:05.489865",
+      "collectedAt": "2026-12-23T04:40:14.024689",
       "engagementScore": 25.77
     },
     {
@@ -508,13 +525,13 @@
       "channel": "br1ant",
       "publishedAt": "2026-12-18T05:15:50Z",
       "url": "https://www.youtube.com/watch?v=a-QjHP4fTK0",
-      "viewCount": 656274,
-      "likeCount": 14874,
-      "commentCount": 852,
+      "viewCount": 682293,
+      "likeCount": 15531,
+      "commentCount": 875,
       "duration": "PT17S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-22T05:25:05.489881",
-      "engagementScore": 25.26
+      "collectedAt": "2026-12-23T04:40:14.024707",
+      "engagementScore": 25.33
     },
     {
       "platform": "youtube",
@@ -525,36 +542,19 @@
       "channel": "Editing Snapped ",
       "publishedAt": "2026-12-05T13:44:02Z",
       "url": "https://www.youtube.com/watch?v=0mdHzS1OL0Y",
-      "viewCount": 41971,
-      "likeCount": 936,
+      "viewCount": 42305,
+      "likeCount": 940,
       "commentCount": 26,
       "duration": "PT7M31S",
       "keyword": "motion design trends",
-      "collectedAt": "2026-12-22T05:25:05.080705",
-      "engagementScore": 23.54
-    },
-    {
-      "platform": "youtube",
-      "id": "6FA1Ihv0kHY",
-      "title": "Lalalala Sandrone xd!  #genshinimpact #animation #genshin #edit",
-      "description": "A short animation featuring Sandrone! ──────────────────────── ABOUT THE ANIMATION Made with ...",
-      "thumbnail": "https://i.ytimg.com/vi/6FA1Ihv0kHY/hqdefault.jpg",
-      "channel": "br1ant",
-      "publishedAt": "2026-12-20T05:50:34Z",
-      "url": "https://www.youtube.com/watch?v=6FA1Ihv0kHY",
-      "viewCount": 688440,
-      "likeCount": 14693,
-      "commentCount": 593,
-      "duration": "PT17S",
-      "keyword": "after effects animation",
-      "collectedAt": "2026-12-22T05:25:05.489878",
-      "engagementScore": 23.07
+      "collectedAt": "2026-12-23T04:40:13.555388",
+      "engagementScore": 23.45
     }
   ],
   "summary": {
     "youtubeVideos": 50,
     "vimeoVideos": 0,
-    "totalViews": 196942701,
-    "avgEngagement": 12.57
+    "totalViews": 191293576,
+    "avgEngagement": 13.97
   }
 }
