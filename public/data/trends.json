@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T04:31:16.711501",
+  "lastUpdated": "2026-12-26T04:28:49.875255",
   "totalVideos": 50,
   "keywordTrends": [
     {
@@ -30,7 +30,7 @@
   "platformStats": {
     "youtube": {
       "count": 50,
-      "totalViews": 133173097
+      "totalViews": 148927639
     },
     "vimeo": {
       "count": 0,
@@ -47,13 +47,13 @@
       "channel": "Oddlume",
       "publishedAt": "2026-12-18T13:00:28Z",
       "url": "https://www.youtube.com/watch?v=mx_89Vcytag",
-      "viewCount": 33316115,
-      "likeCount": 94605,
-      "commentCount": 376,
+      "viewCount": 33835067,
+      "likeCount": 96274,
+      "commentCount": 390,
       "duration": "PT9S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-25T04:30:30.448412",
-      "engagementScore": 2.86
+      "collectedAt": "2026-12-26T04:28:08.608528",
+      "engagementScore": 2.87
     },
     {
       "platform": "youtube",
@@ -64,13 +64,13 @@
       "channel": "Oddlume",
       "publishedAt": "2026-12-18T13:00:28Z",
       "url": "https://www.youtube.com/watch?v=mx_89Vcytag",
-      "viewCount": 33316115,
-      "likeCount": 94605,
-      "commentCount": 376,
+      "viewCount": 33835067,
+      "likeCount": 96274,
+      "commentCount": 390,
       "duration": "PT9S",
       "keyword": "3d motion design",
-      "collectedAt": "2026-12-25T04:30:30.841339",
-      "engagementScore": 2.86
+      "collectedAt": "2026-12-26T04:28:09.106303",
+      "engagementScore": 2.87
     },
     {
       "platform": "youtube",
@@ -81,13 +81,30 @@
       "channel": "Endless Render",
       "publishedAt": "2026-12-20T05:00:10Z",
       "url": "https://www.youtube.com/watch?v=eOkqPpGjrwI",
-      "viewCount": 17616219,
-      "likeCount": 49112,
+      "viewCount": 17842721,
+      "likeCount": 49593,
       "commentCount": 68,
       "duration": "PT9S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-25T04:30:30.448420",
-      "engagementScore": 2.8
+      "collectedAt": "2026-12-26T04:28:08.608542",
+      "engagementScore": 2.79
+    },
+    {
+      "platform": "youtube",
+      "id": "eTbMc0OVVxM",
+      "title": "I 3D Printed a Car Sliding Sideways Into the Tightest Parking Spot in 3D 🚗",
+      "description": "Every layer of the print is one frame of the animation — the motion is built into the G-code itself. Timelapse art that animates as it ...",
+      "thumbnail": "https://i.ytimg.com/vi/eTbMc0OVVxM/hqdefault.jpg",
+      "channel": "Layer Frames",
+      "publishedAt": "2026-12-13T23:00:38Z",
+      "url": "https://www.youtube.com/watch?v=eTbMc0OVVxM",
+      "viewCount": 11775067,
+      "likeCount": 100625,
+      "commentCount": 343,
+      "duration": "PT11S",
+      "keyword": "3d motion design",
+      "collectedAt": "2026-12-26T04:28:09.106317",
+      "engagementScore": 8.6
     },
     {
       "platform": "youtube",
@@ -98,13 +115,13 @@
       "channel": "Glass Drop 3D",
       "publishedAt": "2026-12-22T17:27:17Z",
       "url": "https://www.youtube.com/watch?v=uT-SxFh-W8w",
-      "viewCount": 5165867,
-      "likeCount": 15915,
-      "commentCount": 30,
+      "viewCount": 5344896,
+      "likeCount": 16555,
+      "commentCount": 31,
       "duration": "PT10S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-25T04:30:30.448424",
-      "engagementScore": 3.09
+      "collectedAt": "2026-12-26T04:28:08.608549",
+      "engagementScore": 3.11
     },
     {
       "platform": "youtube",
@@ -115,13 +132,13 @@
       "channel": "XUCHIHA",
       "publishedAt": "2026-11-26T13:57:04Z",
       "url": "https://www.youtube.com/watch?v=-fWfbeWkYgE",
-      "viewCount": 5132284,
-      "likeCount": 138201,
-      "commentCount": 2644,
+      "viewCount": 5216151,
+      "likeCount": 140253,
+      "commentCount": 2694,
       "duration": "PT26S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-25T04:30:29.727777",
-      "engagementScore": 27.96
+      "collectedAt": "2026-12-26T04:28:07.783002",
+      "engagementScore": 27.92
     },
     {
       "platform": "youtube",
@@ -132,13 +149,13 @@
       "channel": "Loop Cab",
       "publishedAt": "2026-12-19T08:33:27Z",
       "url": "https://www.youtube.com/watch?v=CENGT5jQGts",
-      "viewCount": 4475328,
-      "likeCount": 22004,
-      "commentCount": 14,
+      "viewCount": 4708830,
+      "likeCount": 23170,
+      "commentCount": 15,
       "duration": "PT17S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-25T04:30:30.448422",
-      "engagementScore": 4.92
+      "collectedAt": "2026-12-26T04:28:08.608546",
+      "engagementScore": 4.93
     },
     {
       "platform": "youtube",
@@ -149,13 +166,30 @@
       "channel": "Loop Cab",
       "publishedAt": "2026-12-19T08:33:27Z",
       "url": "https://www.youtube.com/watch?v=CENGT5jQGts",
-      "viewCount": 4475328,
-      "likeCount": 22004,
-      "commentCount": 14,
+      "viewCount": 4708830,
+      "likeCount": 23170,
+      "commentCount": 15,
       "duration": "PT17S",
       "keyword": "3d motion design",
-      "collectedAt": "2026-12-25T04:30:30.841347",
-      "engagementScore": 4.92
+      "collectedAt": "2026-12-26T04:28:09.106321",
+      "engagementScore": 4.93
+    },
+    {
+      "platform": "youtube",
+      "id": "mmfNWTzEKxk",
+      "title": "Satisfying Christmas Ep 5 Perfect Loop 🎄 Smaller or deeper? #satisfying",
+      "description": "A dark hole in a floor of giant red, green and white toy bricks… 120 little bricks rain in ring after ring… and the dark hole is still ...",
+      "thumbnail": "https://i.ytimg.com/vi/mmfNWTzEKxk/hqdefault.jpg",
+      "channel": "For Some Reason Satisfying",
+      "publishedAt": "2026-12-24T09:00:05Z",
+      "url": "https://www.youtube.com/watch?v=mmfNWTzEKxk",
+      "viewCount": 4124668,
+      "likeCount": 12307,
+      "commentCount": 2,
+      "duration": "PT9S",
+      "keyword": "blender motion graphics",
+      "collectedAt": "2026-12-26T04:28:08.608556",
+      "engagementScore": 2.98
     },
     {
       "platform": "youtube",
@@ -166,13 +200,13 @@
       "channel": "OpenAI",
       "publishedAt": "2026-12-11T18:59:32Z",
       "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
-      "viewCount": 3335556,
-      "likeCount": 44088,
-      "commentCount": 3049,
+      "viewCount": 3407169,
+      "likeCount": 44483,
+      "commentCount": 3062,
       "duration": "PT2M10S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-25T04:30:30.448426",
-      "engagementScore": 15.05
+      "collectedAt": "2026-12-26T04:28:08.608552",
+      "engagementScore": 14.85
     },
     {
       "platform": "youtube",
@@ -183,13 +217,13 @@
       "channel": "Oopsi Lab",
       "publishedAt": "2026-12-23T09:54:35Z",
       "url": "https://www.youtube.com/watch?v=lihWQBDdtDs",
-      "viewCount": 2356313,
-      "likeCount": 11743,
+      "viewCount": 2414727,
+      "likeCount": 11990,
       "commentCount": 7,
       "duration": "PT18S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-25T04:30:30.448429",
-      "engagementScore": 4.99
+      "collectedAt": "2026-12-26T04:28:08.608559",
+      "engagementScore": 4.97
     },
     {
       "platform": "youtube",
@@ -200,13 +234,13 @@
       "channel": "Xreder",
       "publishedAt": "2026-12-17T07:53:09Z",
       "url": "https://www.youtube.com/watch?v=9srxsSlYqa8",
-      "viewCount": 2248364,
-      "likeCount": 7085,
+      "viewCount": 2270767,
+      "likeCount": 7129,
       "commentCount": 5,
       "duration": "PT11S",
       "keyword": "3d motion design",
-      "collectedAt": "2026-12-25T04:30:30.841349",
-      "engagementScore": 3.16
+      "collectedAt": "2026-12-26T04:28:09.106332",
+      "engagementScore": 3.14
     },
     {
       "platform": "youtube",
@@ -217,47 +251,13 @@
       "channel": "Deep Layer Loops",
       "publishedAt": "2026-12-17T11:00:07Z",
       "url": "https://www.youtube.com/watch?v=gVu4iNgyM3I",
-      "viewCount": 1968032,
-      "likeCount": 5606,
+      "viewCount": 2242417,
+      "likeCount": 6229,
       "commentCount": 7,
       "duration": "PT7S",
       "keyword": "3d motion design",
-      "collectedAt": "2026-12-25T04:30:30.841356",
-      "engagementScore": 2.86
-    },
-    {
-      "platform": "youtube",
-      "id": "7IWpQw7cOj8",
-      "title": "&quot;Stay Hard!...💀&quot; - New vs Old Cartoons Edit | F!xmexed - Alvida (Slowed &amp; Reverb)",
-      "description": "\"Stay Hard!...  \" - New vs Old Cartoons Edit | F!xmexed - Alvida (Slowed & Reverb) #shorts #edit #cartoons #aftereffects ...",
-      "thumbnail": "https://i.ytimg.com/vi/7IWpQw7cOj8/hqdefault.jpg",
-      "channel": "FicTic_Editz",
-      "publishedAt": "2026-11-25T06:01:48Z",
-      "url": "https://www.youtube.com/watch?v=7IWpQw7cOj8",
-      "viewCount": 1759013,
-      "likeCount": 85333,
-      "commentCount": 3076,
-      "duration": "PT26S",
-      "keyword": "after effects animation",
-      "collectedAt": "2026-12-25T04:30:29.727791",
-      "engagementScore": 52.01
-    },
-    {
-      "platform": "youtube",
-      "id": "EJgLM7B4OvI",
-      "title": "Lalalala Hutao Xd!  #genshinimpact #animation #genshin #edit",
-      "description": "A short animation featuring Hutao! ──────────────────────── ABOUT THE ANIMATION Made with [IA ...",
-      "thumbnail": "https://i.ytimg.com/vi/EJgLM7B4OvI/hqdefault.jpg",
-      "channel": "br1ant",
-      "publishedAt": "2026-12-17T05:27:55Z",
-      "url": "https://www.youtube.com/watch?v=EJgLM7B4OvI",
-      "viewCount": 1346965,
-      "likeCount": 28390,
-      "commentCount": 1132,
-      "duration": "PT17S",
-      "keyword": "after effects animation",
-      "collectedAt": "2026-12-25T04:30:29.727800",
-      "engagementScore": 22.76
+      "collectedAt": "2026-12-26T04:28:09.106335",
+      "engagementScore": 2.78
     },
     {
       "platform": "youtube",
@@ -268,13 +268,13 @@
       "channel": "Abdulaziz-Edits",
       "publishedAt": "2026-11-26T16:04:52Z",
       "url": "https://www.youtube.com/watch?v=Y2gTALrWrVs",
-      "viewCount": 1333467,
-      "likeCount": 33469,
-      "commentCount": 442,
+      "viewCount": 1336474,
+      "likeCount": 33509,
+      "commentCount": 444,
       "duration": "PT58S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-25T04:30:29.727794",
-      "engagementScore": 25.76
+      "collectedAt": "2026-12-26T04:28:07.783017",
+      "engagementScore": 25.74
     },
     {
       "platform": "youtube",
@@ -285,13 +285,13 @@
       "channel": "Goretska AI",
       "publishedAt": "2026-11-30T23:58:15Z",
       "url": "https://www.youtube.com/watch?v=JmR5zS42Bt8",
-      "viewCount": 1307403,
-      "likeCount": 35221,
-      "commentCount": 12420,
+      "viewCount": 1326403,
+      "likeCount": 35729,
+      "commentCount": 12633,
       "duration": "PT22M25S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-25T04:30:30.448431",
-      "engagementScore": 45.94
+      "collectedAt": "2026-12-26T04:28:08.608562",
+      "engagementScore": 45.99
     },
     {
       "platform": "youtube",
@@ -302,13 +302,13 @@
       "channel": "Goretska AI",
       "publishedAt": "2026-11-30T23:58:15Z",
       "url": "https://www.youtube.com/watch?v=JmR5zS42Bt8",
-      "viewCount": 1307403,
-      "likeCount": 35221,
-      "commentCount": 12420,
+      "viewCount": 1326403,
+      "likeCount": 35729,
+      "commentCount": 12633,
       "duration": "PT22M25S",
       "keyword": "3d motion design",
-      "collectedAt": "2026-12-25T04:30:30.841358",
-      "engagementScore": 45.94
+      "collectedAt": "2026-12-26T04:28:09.106339",
+      "engagementScore": 45.99
     },
     {
       "platform": "youtube",
@@ -319,13 +319,13 @@
       "channel": "Ianimation",
       "publishedAt": "2026-12-17T19:43:03Z",
       "url": "https://www.youtube.com/watch?v=WwP6Ol656Bo",
-      "viewCount": 1225303,
-      "likeCount": 19651,
-      "commentCount": 323,
+      "viewCount": 1231850,
+      "likeCount": 19728,
+      "commentCount": 324,
       "duration": "PT15S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-25T04:30:29.727803",
-      "engagementScore": 16.56
+      "collectedAt": "2026-12-26T04:28:07.783025",
+      "engagementScore": 16.54
     },
     {
       "platform": "youtube",
@@ -336,13 +336,13 @@
       "channel": "Eagle Stan",
       "publishedAt": "2026-12-03T12:00:25Z",
       "url": "https://www.youtube.com/watch?v=0etaXpMtbs0",
-      "viewCount": 1184484,
-      "likeCount": 59338,
-      "commentCount": 1243,
+      "viewCount": 1195589,
+      "likeCount": 59672,
+      "commentCount": 1244,
       "duration": "PT35S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-25T04:30:29.727797",
-      "engagementScore": 52.19
+      "collectedAt": "2026-12-26T04:28:07.783022",
+      "engagementScore": 51.99
     },
     {
       "platform": "youtube",
@@ -353,33 +353,50 @@
       "channel": "OpenAI",
       "publishedAt": "2026-12-11T19:26:15Z",
       "url": "https://www.youtube.com/watch?v=i-dwTuumiPA",
-      "viewCount": 1102088,
-      "likeCount": 13983,
-      "commentCount": 1072,
+      "viewCount": 1119268,
+      "likeCount": 14196,
+      "commentCount": 1087,
       "duration": "PT1M17S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-25T04:30:30.448433",
+      "collectedAt": "2026-12-26T04:28:08.608566",
       "engagementScore": 14.63
     },
     {
       "platform": "youtube",
-      "id": "6FA1Ihv0kHY",
-      "title": "Lalalala Sandrone xd!  #genshinimpact #animation #genshin #edit",
-      "description": "A short animation featuring Sandrone! ──────────────────────── ABOUT THE ANIMATION Made with ...",
-      "thumbnail": "https://i.ytimg.com/vi/6FA1Ihv0kHY/hqdefault.jpg",
-      "channel": "br1ant",
-      "publishedAt": "2026-12-20T05:50:34Z",
-      "url": "https://www.youtube.com/watch?v=6FA1Ihv0kHY",
-      "viewCount": 866376,
-      "likeCount": 18231,
-      "commentCount": 753,
-      "duration": "PT17S",
-      "keyword": "after effects animation",
-      "collectedAt": "2026-12-25T04:30:29.727806",
-      "engagementScore": 22.78
+      "id": "kwG3oZiFRWM",
+      "title": "Endless Blue Glass LEGO 🔁 Can you find the end? #3danimation #statifying",
+      "description": "nfinite glass LEGO loop Every piece falls into place… and the pattern never ends. Watch it again — can you spot where the ...",
+      "thumbnail": "https://i.ytimg.com/vi/kwG3oZiFRWM/hqdefault.jpg",
+      "channel": "Ball Drop",
+      "publishedAt": "2026-12-21T12:56:04Z",
+      "url": "https://www.youtube.com/watch?v=kwG3oZiFRWM",
+      "viewCount": 924703,
+      "likeCount": 3127,
+      "commentCount": 5,
+      "duration": "PT9S",
+      "keyword": "3d motion design",
+      "collectedAt": "2026-12-26T04:28:09.106347",
+      "engagementScore": 3.39
     }
   ],
   "topEngagement": [
+    {
+      "platform": "youtube",
+      "id": "DVdagxck5mY",
+      "title": "Rukia Christmas edit 🎄❤️🖤 #bleach #rukia #christmas #motiongraphics #typography",
+      "description": "Contact Me: Project file (AE): soon Telegram (Twixtors & resources): https://t.me/prov_soo TikTok: ...",
+      "thumbnail": "https://i.ytimg.com/vi/DVdagxck5mY/hqdefault.jpg",
+      "channel": "Provsoo",
+      "publishedAt": "2026-12-08T14:38:25Z",
+      "url": "https://www.youtube.com/watch?v=DVdagxck5mY",
+      "viewCount": 5906,
+      "likeCount": 638,
+      "commentCount": 14,
+      "duration": "PT14S",
+      "keyword": "motion graphics 2024",
+      "collectedAt": "2026-12-26T04:28:06.973907",
+      "engagementScore": 112.77
+    },
     {
       "platform": "youtube",
       "id": "sSK8SeQ2KUk",
@@ -389,13 +406,13 @@
       "channel": "Provsoo",
       "publishedAt": "2026-12-15T16:37:47Z",
       "url": "https://www.youtube.com/watch?v=sSK8SeQ2KUk",
-      "viewCount": 21282,
-      "likeCount": 1880,
-      "commentCount": 56,
+      "viewCount": 22140,
+      "likeCount": 1935,
+      "commentCount": 57,
       "duration": "PT14S",
       "keyword": "motion graphics 2024",
-      "collectedAt": "2026-12-25T04:30:28.483462",
-      "engagementScore": 93.6
+      "collectedAt": "2026-12-26T04:28:06.973900",
+      "engagementScore": 92.55
     },
     {
       "platform": "youtube",
@@ -406,30 +423,13 @@
       "channel": "Eagle Stan",
       "publishedAt": "2026-12-03T12:00:25Z",
       "url": "https://www.youtube.com/watch?v=0etaXpMtbs0",
-      "viewCount": 1184484,
-      "likeCount": 59338,
-      "commentCount": 1243,
+      "viewCount": 1195589,
+      "likeCount": 59672,
+      "commentCount": 1244,
       "duration": "PT35S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-25T04:30:29.727797",
-      "engagementScore": 52.19
-    },
-    {
-      "platform": "youtube",
-      "id": "7IWpQw7cOj8",
-      "title": "&quot;Stay Hard!...💀&quot; - New vs Old Cartoons Edit | F!xmexed - Alvida (Slowed &amp; Reverb)",
-      "description": "\"Stay Hard!...  \" - New vs Old Cartoons Edit | F!xmexed - Alvida (Slowed & Reverb) #shorts #edit #cartoons #aftereffects ...",
-      "thumbnail": "https://i.ytimg.com/vi/7IWpQw7cOj8/hqdefault.jpg",
-      "channel": "FicTic_Editz",
-      "publishedAt": "2026-11-25T06:01:48Z",
-      "url": "https://www.youtube.com/watch?v=7IWpQw7cOj8",
-      "viewCount": 1759013,
-      "likeCount": 85333,
-      "commentCount": 3076,
-      "duration": "PT26S",
-      "keyword": "after effects animation",
-      "collectedAt": "2026-12-25T04:30:29.727791",
-      "engagementScore": 52.01
+      "collectedAt": "2026-12-26T04:28:07.783022",
+      "engagementScore": 51.99
     },
     {
       "platform": "youtube",
@@ -440,13 +440,13 @@
       "channel": "Goretska AI",
       "publishedAt": "2026-11-30T23:58:15Z",
       "url": "https://www.youtube.com/watch?v=JmR5zS42Bt8",
-      "viewCount": 1307403,
-      "likeCount": 35221,
-      "commentCount": 12420,
+      "viewCount": 1326403,
+      "likeCount": 35729,
+      "commentCount": 12633,
       "duration": "PT22M25S",
       "keyword": "blender motion graphics",
-      "collectedAt": "2026-12-25T04:30:30.448431",
-      "engagementScore": 45.94
+      "collectedAt": "2026-12-26T04:28:08.608562",
+      "engagementScore": 45.99
     },
     {
       "platform": "youtube",
@@ -457,47 +457,13 @@
       "channel": "Goretska AI",
       "publishedAt": "2026-11-30T23:58:15Z",
       "url": "https://www.youtube.com/watch?v=JmR5zS42Bt8",
-      "viewCount": 1307403,
-      "likeCount": 35221,
-      "commentCount": 12420,
+      "viewCount": 1326403,
+      "likeCount": 35729,
+      "commentCount": 12633,
       "duration": "PT22M25S",
       "keyword": "3d motion design",
-      "collectedAt": "2026-12-25T04:30:30.841358",
-      "engagementScore": 45.94
-    },
-    {
-      "platform": "youtube",
-      "id": "Iq0G_99-4JQ",
-      "title": "Maya Lagaiche | Music Motion Graphics | Jeem Editz",
-      "description": "Experience “Maya Lagaiche” through creative music motion graphics, expressive typography animation, dynamic visual effects, ...",
-      "thumbnail": "https://i.ytimg.com/vi/Iq0G_99-4JQ/hqdefault.jpg",
-      "channel": "JEEM EDITZ",
-      "publishedAt": "2026-11-26T09:23:58Z",
-      "url": "https://www.youtube.com/watch?v=Iq0G_99-4JQ",
-      "viewCount": 19201,
-      "likeCount": 592,
-      "commentCount": 24,
-      "duration": "PT34S",
-      "keyword": "motion graphics 2024",
-      "collectedAt": "2026-12-25T04:30:28.483465",
-      "engagementScore": 33.33
-    },
-    {
-      "platform": "youtube",
-      "id": "Hy5huF2krVE",
-      "title": "Avengers Doomsday at Omniplex Cinema Glasgow 4D eMotion",
-      "description": "Watching Avengers: Doomsday in 4D was a wild ride! Glasgow is home to the UK's first 4D E-Motion cinema, complete with ...",
-      "thumbnail": "https://i.ytimg.com/vi/Hy5huF2krVE/hqdefault.jpg",
-      "channel": "The Olive Tree Family",
-      "publishedAt": "2026-12-18T10:09:26Z",
-      "url": "https://www.youtube.com/watch?v=Hy5huF2krVE",
-      "viewCount": 15710,
-      "likeCount": 393,
-      "commentCount": 26,
-      "duration": "PT45S",
-      "keyword": "cinema 4d motion",
-      "collectedAt": "2026-12-25T04:30:30.099382",
-      "engagementScore": 28.33
+      "collectedAt": "2026-12-26T04:28:09.106339",
+      "engagementScore": 45.99
     },
     {
       "platform": "youtube",
@@ -508,13 +474,30 @@
       "channel": "XUCHIHA",
       "publishedAt": "2026-11-26T13:57:04Z",
       "url": "https://www.youtube.com/watch?v=-fWfbeWkYgE",
-      "viewCount": 5132284,
-      "likeCount": 138201,
-      "commentCount": 2644,
+      "viewCount": 5216151,
+      "likeCount": 140253,
+      "commentCount": 2694,
       "duration": "PT26S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-25T04:30:29.727777",
-      "engagementScore": 27.96
+      "collectedAt": "2026-12-26T04:28:07.783002",
+      "engagementScore": 27.92
+    },
+    {
+      "platform": "youtube",
+      "id": "Hy5huF2krVE",
+      "title": "Avengers Doomsday at Omniplex Cinema Glasgow 4D eMotion",
+      "description": "Watching Avengers: Doomsday in 4D was a wild ride! Glasgow is home to the UK's first 4D E-Motion cinema, complete with ...",
+      "thumbnail": "https://i.ytimg.com/vi/Hy5huF2krVE/hqdefault.jpg",
+      "channel": "The Olive Tree Family",
+      "publishedAt": "2026-12-18T10:09:26Z",
+      "url": "https://www.youtube.com/watch?v=Hy5huF2krVE",
+      "viewCount": 16306,
+      "likeCount": 398,
+      "commentCount": 26,
+      "duration": "PT45S",
+      "keyword": "cinema 4d motion",
+      "collectedAt": "2026-12-26T04:28:08.165649",
+      "engagementScore": 27.6
     },
     {
       "platform": "youtube",
@@ -525,13 +508,30 @@
       "channel": "br1ant",
       "publishedAt": "2026-12-19T06:29:36Z",
       "url": "https://www.youtube.com/watch?v=cmDMyuBHg64",
-      "viewCount": 679753,
-      "likeCount": 16404,
-      "commentCount": 834,
+      "viewCount": 718877,
+      "likeCount": 17098,
+      "commentCount": 868,
       "duration": "PT17S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-25T04:30:29.727814",
-      "engagementScore": 26.59
+      "collectedAt": "2026-12-26T04:28:07.783044",
+      "engagementScore": 26.2
+    },
+    {
+      "platform": "youtube",
+      "id": "5PRFj037iQ8",
+      "title": "Lalalala Furina Xd!  #genshinimpact #animation #genshin #edit",
+      "description": "A short animation featuring Furina x Aether. ANIMATION: AI (Artificial Intelligence) ...",
+      "thumbnail": "https://i.ytimg.com/vi/5PRFj037iQ8/hqdefault.jpg",
+      "channel": "br1ant",
+      "publishedAt": "2026-12-16T06:08:21Z",
+      "url": "https://www.youtube.com/watch?v=5PRFj037iQ8",
+      "viewCount": 905822,
+      "likeCount": 22288,
+      "commentCount": 638,
+      "duration": "PT17S",
+      "keyword": "after effects animation",
+      "collectedAt": "2026-12-26T04:28:07.783028",
+      "engagementScore": 26.01
     },
     {
       "platform": "youtube",
@@ -542,19 +542,19 @@
       "channel": "Abdulaziz-Edits",
       "publishedAt": "2026-11-26T16:04:52Z",
       "url": "https://www.youtube.com/watch?v=Y2gTALrWrVs",
-      "viewCount": 1333467,
-      "likeCount": 33469,
-      "commentCount": 442,
+      "viewCount": 1336474,
+      "likeCount": 33509,
+      "commentCount": 444,
       "duration": "PT58S",
       "keyword": "after effects animation",
-      "collectedAt": "2026-12-25T04:30:29.727794",
-      "engagementScore": 25.76
+      "collectedAt": "2026-12-26T04:28:07.783017",
+      "engagementScore": 25.74
     }
   ],
   "summary": {
     "youtubeVideos": 50,
     "vimeoVideos": 0,
-    "totalViews": 133173097,
-    "avgEngagement": 16.46
+    "totalViews": 148927639,
+    "avgEngagement": 17.19
   }
 }
